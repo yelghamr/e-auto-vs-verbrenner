@@ -16,6 +16,7 @@ from matplotlib.ticker import FuncFormatter
 from scipy import stats
 
 import auswertung as aw
+import ladepunkte as lp
 
 # --------------------------------------------------------------------------- Farben
 GRUEN = "#1F9E89"      # E-Auto günstiger
@@ -41,7 +42,7 @@ SEITEN = [
     "7 · Robustheit & Langzeit",
     "8 · Limitationen",
     "9 · Empfehlung & Ausblick",
-]
+] + lp.SEITEN
 
 
 # --------------------------------------------------------------------------- Hilfsfunktionen
@@ -620,8 +621,10 @@ def main():
         seite_robustheit(basis)
     elif seite == SEITEN[7]:
         seite_limitationen()
-    else:
+    elif seite == SEITEN[8]:
         seite_empfehlung(bev)
+    else:
+        lp.zeige_seite(seite, lp.lade_ladeinfrastruktur())
 
     st.divider()
     i = SEITEN.index(seite)
