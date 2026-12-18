@@ -51,6 +51,17 @@ def delta(zahl, nachkomma=0):
     return ("+" if zahl > 0 else "") + de(zahl, nachkomma).replace("−", "-")
 
 
+def deutsch(tabelle):
+    """Zahlen einer Tabelle als Text im deutschen Format (ganze Zahlen ohne, Kommazahlen mit 2 Nachkommastellen)."""
+    tabelle = tabelle.copy()
+    for spalte in tabelle.columns:
+        if pd.api.types.is_integer_dtype(tabelle[spalte]):
+            tabelle[spalte] = tabelle[spalte].map(de)
+        elif pd.api.types.is_float_dtype(tabelle[spalte]):
+            tabelle[spalte] = tabelle[spalte].map(lambda v: de(v, 2))
+    return tabelle
+
+
 def zeige(fig):
     st.pyplot(fig)
     plt.close(fig)
@@ -142,7 +153,7 @@ def tabelle_box(daten, nr):
 def seite_frage(daten):
     regionen, nrw = aufteilen(daten)
     st.title("Ladeinfrastruktur: Gibt es genug öffentliche Ladepunkte in NRW?")
-    st.markdown("**Teil 2 des Projekts: Verfügbarkeit und Ladegeschwindigkeit öffentlicher Ladepunkte**  \n"
+    st.markdown("**Projektteil Ladeinfrastruktur: Verfügbarkeit und Ladegeschwindigkeit öffentlicher Ladepunkte**  \n"
                 "Neun zufällig gewählte Regionen stehen stellvertretend für die 53 Kreise und kreisfreien Städte in NRW.")
 
     a, b, c, d = st.columns(4)
@@ -188,7 +199,7 @@ def seite_frage(daten):
                          "BEV_Anteil_Prozent", "BEV_je_Ladepunkt", "Schnellladeanteil_Prozent"]].rename(columns={
             "Einwohner_je_Ladepunkt": "Einwohner je LP", "BEV_Anteil_Prozent": "BEV-Anteil (%)",
             "BEV_je_Ladepunkt": "BEV je LP", "Schnellladeanteil_Prozent": "Schnellladeanteil (%)"})
-        st.dataframe(tabelle.round(2), hide_index=True)
+        st.dataframe(deutsch(tabelle), hide_index=True)
         st.caption("„NRW gesamt“ umfasst alle 53 Zulassungsbezirke, nicht nur die neun Regionen. "
                    "BEV-Bestand (Januar) und Ladepunkte (September) stammen aus unterschiedlichen Monaten 2026.")
 
@@ -322,11 +333,12 @@ def seite_bev(daten):
         st.markdown("Der Extremwert muss **nicht** auf einen Ladeengpass hindeuten. "
                     "Zwei Erklärungen sind denkbar, lassen sich mit unseren Daten aber **nicht belegen**:")
         with st.container(border=True):
-            st.markdown("**Vermutung 1 · Private Wallboxen**  \nIm ländlichen Raum gibt es mehr Eigenheime, in denen "
-                        "zu Hause geladen werden kann. Private Ladepunkte stehen nicht im Ladesäulenregister.")
+            st.markdown("**Vermutung 1 · Private Wallboxen**  \nIm ländlichen Raum könnten private Lademöglichkeiten "
+                        "(z. B. Wallboxen in Eigenheimen) stärker verbreitet sein. Sie stehen nicht im Ladesäulenregister "
+                        "der Bundesnetzagentur.")
         with st.container(border=True):
-            st.markdown("**Vermutung 2 · Flotten- und Leasingzulassungen**  \nFirmenwagen werden am Firmensitz "
-                        "zugelassen und erhöhen dort den BEV-Bestand. Hinweis: Euskirchen hat laut KBA ungewöhnlich "
+            st.markdown("**Vermutung 2 · Flotten- und Leasingzulassungen**  \nFlotten- oder Leasingzulassungen am "
+                        "Firmensitz könnten den BEV-Bestand erhöhen. Darauf deutet hin: Euskirchen hat laut KBA ungewöhnlich "
                         "viele neue Pkw (34.054 der Emissionsgruppe Euro 6e gegenüber 9.787 im Nachbarkreis Düren), "
                         "während benachbarte Kreise nur 3,7 bis 4,0 % BEV-Anteil erreichen.")
     with rechts:
@@ -334,7 +346,7 @@ def seite_bev(daten):
         tabelle = regionen.sort_values("BEV_je_Ladepunkt", ascending=False)[
             ["Region", "BEV", "Ladepunkte", "BEV_je_Ladepunkt", "BEV_Anteil_Prozent"]]
         tabelle = tabelle.rename(columns={"BEV_je_Ladepunkt": "BEV je LP", "BEV_Anteil_Prozent": "BEV-Anteil (%)"})
-        st.dataframe(tabelle.round(2), hide_index=True)
+        st.dataframe(deutsch(tabelle), hide_index=True)
     tabelle_box(daten, 2)
 
 
@@ -388,9 +400,9 @@ def seite_zusammenhang(daten):
     m3.metric("p-Wert (zweiseitig)", de(k["p"], 3 if k["p"] < 0.1 else 2))
     m4.metric("Spearman ρ", de(k["rho"], 2), help=f"p = {de(k['p_rho'], 2)}")
     if k["p"] < 0.05:
-        st.success(f"**H₀ verworfen:** Ohne {AUSREISSER} zeigt sich ein deutlicher negativer Zusammenhang "
-                   f"(r = {de(k['r'], 2)}, p = {de(k['p'], 3)}). Wo mehr Ladepunkte je Einwohner stehen, ist der "
-                   "E-Auto-Anteil höher.")
+        st.info(f"**Sensitivitätsprüfung:** Ohne {AUSREISSER} wird der negative Zusammenhang deutlich stärker "
+                f"und signifikant (r = {de(k['r'], 2)}, p = {de(k['p'], 3)}). Das Ergebnis der Hypothesenprüfung "
+                "bleibt aber bei allen neun Regionen: H₀ wird beibehalten.")
     else:
         st.warning(f"**H₀ beibehalten:** Über alle neun Regionen ist der Zusammenhang nur schwach negativ "
                    f"(r = {de(k['r'], 2)}, p = {de(k['p'], 2)}). Ein linearer Zusammenhang lässt sich nicht nachweisen.")
@@ -525,12 +537,14 @@ def seite_fazit(daten):
     ohne = korrelation(regionen[regionen.Region != AUSREISSER])
     ergebnisse = [
         ("Ladeabdeckung", f"{de(regionen.Einwohner_je_Ladepunkt.min())} bis {de(regionen.Einwohner_je_Ladepunkt.max())} "
-                          f"Einwohner je Ladepunkt (NRW: {de(nrw.Einwohner_je_Ladepunkt)}). Städte haben das dichteste Netz."),
+                          f"Einwohner je Ladepunkt (NRW: {de(nrw.Einwohner_je_Ladepunkt)}). Am dichtesten: Düsseldorf, Bonn "
+                          "und der ländliche Kreis Borken."),
         ("E-Autos je Ladepunkt", f"Acht Regionen liegen zwischen {de(regionen.BEV_je_Ladepunkt.min(), 1)} und "
                                  f"{de(regionen.BEV_je_Ladepunkt.nlargest(2).iloc[1], 1)}; "
                                  f"{AUSREISSER} fällt mit {de(regionen.BEV_je_Ladepunkt.max(), 1)} heraus."),
         ("Hypothese", f"Mit allen 9 Regionen kein signifikanter Zusammenhang (r = {de(alle['r'], 2)}, p = {de(alle['p'], 2)}); "
-                      f"ohne Euskirchen schon (r = {de(ohne['r'], 2)}, p = {de(ohne['p'], 3)})."),
+                      f"H₀ beibehalten. Ohne Euskirchen (Sensitivitätsprüfung) wäre er signifikant "
+                      f"(r = {de(ohne['r'], 2)}, p = {de(ohne['p'], 3)})."),
         ("Ladegeschwindigkeit", f"Typischer öffentlicher Ladepunkt: 22 kW. {de(nrw.HPC_ab150kW_Prozent, 1)} % der "
                                 f"Ladepunkte in NRW schaffen ≥ 150 kW, oft mit geteilter Leistung."),
     ]
@@ -551,7 +565,7 @@ def seite_fazit(daten):
         with st.container(border=True):
             st.markdown("**Verbindung zur Wirtschaftlichkeit**  \nWer zu Hause laden kann, zahlt rund 35 ct/kWh. "
                         "Wer auf öffentliche Ladepunkte angewiesen ist, zahlt meist 50–60 ct/kWh – ab ≈ 44 ct/kWh ist "
-                        "laut Teil 1 meist der Verbrenner günstiger (Seite 5).")
+                        "laut Wirtschaftlichkeitsteil meist der Verbrenner günstiger (Seite 5).")
 
     with st.expander("Quellen"):
         st.markdown(
