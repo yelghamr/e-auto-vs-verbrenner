@@ -91,6 +91,53 @@ def horizontal_stil(ax):
     ax.invert_yaxis()
 
 
+# --------------------------------------------------------------------------- Originaltabellen (zum Aufklappen)
+TABELLEN = {
+    1: ("Tabelle 1: Öffentliche Ladeinfrastruktur – NRW und neun Vergleichsregionen",
+        [("Ladeeinrichtungen", "Ladeeinrichtungen gesamt", 0, ""),
+         ("Ladepunkte", "Ladepunkte gesamt", 0, ""),
+         ("Schnellladeeinrichtungen", "Schnellladeeinrichtungen", 0, ""),
+         ("Schnellladeanteil_Prozent", "Schnellladeanteil (%)", 2, " %"),
+         ("Einwohner", "Einwohner (31.12.2025)", 0, ""),
+         ("Einwohner_je_Ladepunkt", "Einwohner je Ladepunkt", 0, "")],
+        "Bundesnetzagentur: 01.09.2026 · Einwohner: Destatis, 31.12.2025. Einwohner je Ladepunkt = Einwohner / "
+        "öffentliche Ladepunkte (kleiner = mehr Ladepunkte relativ zur Bevölkerung). Schnellladeanteil = "
+        "Schnellladeeinrichtungen / alle Ladeeinrichtungen. NRW umfasst alle 53 Kreise/kreisfreien Städte."),
+    2: ("Tabelle 2: Elektroautos (BEV) – NRW und ausgewählte Regionen",
+        [("Pkw", "Pkw insgesamt", 0, ""),
+         ("BEV", "Elektroautos (BEV)", 0, ""),
+         ("BEV_Anteil_Prozent", "BEV-Anteil (%)", 2, " %"),
+         ("BEV_je_Ladepunkt", "BEV je öffentlichem Ladepunkt", 2, "")],
+        "KBA FZ1.2: 01.01.2026 (BEV ohne Plug-in-Hybride) · Ladepunkte: Bundesnetzagentur, 01.09.2026. "
+        "BEV je Ladepunkt ist keine tatsächliche Auslastung und berücksichtigt keine privaten Ladestationen."),
+    3: ("Tabelle 3: Ladeleistung auf Ladepunkt-Ebene & Load-Sharing – NRW und neun Vergleichsregionen",
+        [("Ladepunkte", "Ladepunkte gesamt", 0, ""),
+         ("LP_erfasst", "Erfasste LP (bereinigt)", 0, ""),
+         ("Normal_bis22kW_Prozent", "Normalladen ≤ 22 kW (%)", 1, " %"),
+         ("Schnell_23_149kW_Prozent", "Schnellladen 23–149 kW (%)", 1, " %"),
+         ("HPC_ab150kW_Prozent", "Ultraschnell HPC ≥ 150 kW (%)", 1, " %"),
+         ("Leistung_Mittel_kW", "Ø Leistung je LP (kW)", 1, ""),
+         ("Leistung_Median_kW", "Median je LP (kW)", 0, ""),
+         ("LoadSharing_DC_Prozent", "Load-Sharing an DC-Säulen (%)", 1, " %")],
+        "Eigene Berechnungen auf Basis des Ladesäulenregisters der Bundesnetzagentur (01.09.2026). Datenabdeckung "
+        "nach deterministischer Bereinigung: 98,46 % in der Stichprobe (13.791 von 14.006 LP) bzw. 97,97 % in NRW "
+        "gesamt (40.368 von 41.203 LP)."),
+}
+
+
+def tabelle_box(daten, nr):
+    """Zugeklappte Box mit einer Originaltabelle aus der Word-Datei, Zahlen im deutschen Format."""
+    titel, spalten, hinweis = TABELLEN[nr]
+    tabelle = pd.DataFrame({name: [de(v, nk) + einheit for v in daten[spalte]]
+                            for spalte, name, nk, einheit in spalten})
+    tabelle.index = daten.Region
+    tabelle.index.name = "Region"
+    with st.expander(f"Tabelle {nr} anzeigen"):
+        st.markdown(f"**{titel}**")
+        st.table(tabelle)
+        st.caption(hinweis)
+
+
 # --------------------------------------------------------------------------- Seite 10
 def seite_frage(daten):
     regionen, nrw = aufteilen(daten)
@@ -220,6 +267,7 @@ def seite_abdeckung(daten):
     st.caption("Großstädte wie Düsseldorf und Bonn setzen auf viel Normalladen im Wohnumfeld; Flächenkreise wie "
                "Euskirchen haben weniger Standorte, die aber häufiger auf schnelles Zwischenladen ausgelegt sind. "
                "Private Wallboxen sind nicht enthalten – eine Unterversorgung lässt sich daraus allein nicht ableiten.")
+    tabelle_box(daten, 1)
 
 
 # --------------------------------------------------------------------------- Seite 12
@@ -285,6 +333,7 @@ def seite_bev(daten):
             ["Region", "BEV", "Ladepunkte", "BEV_je_Ladepunkt", "BEV_Anteil_Prozent"]]
         tabelle = tabelle.rename(columns={"BEV_je_Ladepunkt": "BEV je LP", "BEV_Anteil_Prozent": "BEV-Anteil (%)"})
         st.dataframe(tabelle.round(2), hide_index=True)
+    tabelle_box(daten, 2)
 
 
 # --------------------------------------------------------------------------- Seite 13
@@ -450,6 +499,7 @@ def seite_ladegeschwindigkeit(daten):
                     f"(Kreis Mettmann) bis {de(regionen.LoadSharing_DC_Prozent.max(), 1)} % ({AUSREISSER}) der "
                     "Schnellladesäulen. **Für Käufer heißt das:** Lädt nebenan ein zweites Auto, dauert das Laden länger.")
 
+    tabelle_box(daten, 3)
     with st.expander("Datenqualität: Umgang mit fehlenden Steckerleistungen"):
         st.markdown(
             "- Gesamtleistung je Ladeeinrichtung: vollständig (0 % fehlend)\n"
