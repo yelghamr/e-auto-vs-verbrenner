@@ -477,8 +477,8 @@ def seite_ladegeschwindigkeit(daten):
         st.subheader(" ")
         eus = regionen.set_index("Region").loc[AUSREISSER]
         dus = regionen.set_index("Region").loc["Düsseldorf"]
-        st.markdown(f"Der **Median liegt überall bei 22 kW** (Normalladen). Einige sehr starke Schnelllader ziehen "
-                    f"den Mittelwert nach oben – die Verteilung ist **rechtsschief**.")
+        st.markdown("Der **Median liegt überall bei 22 kW** (Normalladen). Einige sehr starke Schnelllader ziehen "
+                    "den Mittelwert nach oben – die Verteilung ist **rechtsschief**.")
         st.markdown(f"- **{AUSREISSER}:** {de(eus.HPC_ab150kW_Prozent, 1)} % HPC, Ø {de(eus.Leistung_Mittel_kW, 1)} kW – "
                     "gleicht die geringere Zahl an Standorten durch schnelle Lader aus.\n"
                     f"- **Düsseldorf:** {de(dus.Normal_bis22kW_Prozent, 1)} % Normalladen, nur "
