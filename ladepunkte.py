@@ -470,7 +470,7 @@ def seite_ladegeschwindigkeit(daten):
     zeige(chart_ladeleistung(daten))
     st.caption("Gezählt werden hier **einzelne Ladepunkte**, nicht Ladeeinrichtungen (Ladesäulen) wie auf Seite 11. "
                "Deshalb weichen die Anteile ab, z. B. Kreis Euskirchen: 29,5 % Schnellladesäulen (Seite 11) vs. "
-               "26,4 % Ladepunkte ≥ 150 kW (hier). Bundesnetzagentur 01.09.2026, nach Bereinigung der "
+               "30,6 % Ladepunkte über 22 kW (hier: 4,2 % + 26,4 %). Bundesnetzagentur 01.09.2026, nach Bereinigung der "
                "Steckerleistungen (Abdeckung 98,46 % in den 9 Regionen, 97,97 % in NRW).")
 
     links, rechts = st.columns([3, 2])
