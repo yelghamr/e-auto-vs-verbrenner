@@ -1,0 +1,584 @@
+Fahrzeug_ID,Fahrzeug,Antrieb_Code,Antrieb_Kategorie,Leistung_kW,Grundpreis_EUR,Kosten_10000km_ct_pro_km,Kosten_15000km_ct_pro_km,Kosten_20000km_ct_pro_km,Kosten_30000km_ct_pro_km
+ADAC35_0001,Alfa Romeo Junior Elettrica 156 Sprint,E,BEV,115,42400,95.6,72.4,59.7,48.1
+ADAC35_0002,Ford Puma 1.0 EcoBoost Hybrid ST PowerShift Automatik,S,Benzin (Hybridstatus prüfen),117,41300,90.1,68.3,58.3,47.6
+ADAC35_0003,Audi A3 allstreet 1.5 TFSI e S tronic,S/E,Plug-in-Hybrid (Super + Strom),150,47150,97.1,73.1,61.4,50.1
+ADAC35_0004,Audi A3 allstreet 1.5 TFSI,S,Benzin (Hybridstatus prüfen),110,36550,85.5,65.1,55.4,45.6
+ADAC35_0005,Audi A3 allstreet 2.0 TDI S tronic,D,Diesel (Hybridstatus prüfen),110,41600,94.8,70.2,59.3,47.7
+ADAC35_0006,Audi A3 Sportback 1.5 TFSI e S tronic,S/E,Plug-in-Hybrid (Super + Strom),150,45350,94.5,71.1,59.6,48.7
+ADAC35_0007,Audi A3 Sportback 1.5 TFSI,S,Benzin (Hybridstatus prüfen),85,31850,79.6,60.4,51.3,42.1
+ADAC35_0008,Audi A3 Sportback 2.0 TDI,D,Diesel (Hybridstatus prüfen),85,35200,85.2,62.9,53.0,42.4
+ADAC35_0009,Audi A5 Avant 2.0 TFSI e-hybrid quattro S tronic,S/E,Plug-in-Hybrid (Super + Strom),220,66750,123.3,92.2,78.6,63.5
+ADAC35_0010,Audi A5 Avant 2.0 TFSI S tronic,S,Benzin (Hybridstatus prüfen),110,49450,110.2,82.6,70.1,56.8
+ADAC35_0011,Audi A5 Avant 2.0 TDI MHEV plus S tronic,D,Diesel (Hybridstatus prüfen),150,58350,121.9,89.0,73.4,58.1
+ADAC35_0012,Audi A5 Limousine 2.0 TFSI e-hybrid quattro S tronic,S/E,Plug-in-Hybrid (Super + Strom),220,65100,122.7,91.6,77.9,62.7
+ADAC35_0013,Audi A5 Limousine 2.0 TFSI S tronic,S,Benzin (Hybridstatus prüfen),110,47800,113.1,84.3,71.2,57.2
+ADAC35_0014,Audi A5 Limousine 2.0 TDI MHEV plus S tronic,D,Diesel (Hybridstatus prüfen),150,56700,127.4,92.4,75.7,59.2
+ADAC35_0015,Audi A6 allroad 2.0 TFSI e-hybrid quattro S tronic,S/E,Plug-in-Hybrid (Super + Strom),270,80250,161.0,118.0,98.7,78.5
+ADAC35_0016,Audi A6 Avant 2.0 TFSI S tronic,S,Benzin (Hybridstatus prüfen),150,58800,135.2,99.4,83.2,65.9
+ADAC35_0017,Audi A6 allroad 3.0 TDI MHEV plus quattro S tronic,D,Diesel (Hybridstatus prüfen),220,77250,167.1,121.3,100.2,78.5
+ADAC35_0018,Audi A6 Avant 2.0 TFSI e-hybrid quattro S tronic,S/E,Plug-in-Hybrid (Super + Strom),220,69100,145.9,106.4,88.6,70.0
+ADAC35_0019,Audi A6 Avant 2.0 TDI MHEV plus S tronic,D,Diesel (Hybridstatus prüfen),150,62600,142.6,102.7,83.6,64.6
+ADAC35_0020,Audi A6 Avant e-tron,E,BEV,240,64450,137.3,99.9,82.2,63.6
+ADAC35_0021,Audi A6 Avant e-tron performance,E,BEV,280,77250,154.6,113.1,93.3,72.6
+ADAC35_0022,Audi A6 Limousine 2.0 TFSI e-hybrid quattro S tronic,S/E,Plug-in-Hybrid (Super + Strom),220,66600,138.0,101.6,85.7,68.9
+ADAC35_0023,Audi A6 Limousine 2.0 TFSI S tronic,S,Benzin (Hybridstatus prüfen),150,56300,132.6,97.9,82.3,66.2
+ADAC35_0024,Audi A6 Limousine 2.0 TDI MHEV plus S tronic,D,Diesel (Hybridstatus prüfen),150,60100,142.4,102.3,83.2,64.1
+ADAC35_0025,Audi Q3 1.5 TFSI e-hybrid S tronic,S/E,Plug-in-Hybrid (Super + Strom),200,50800,104.8,79.7,67.7,55.9
+ADAC35_0026,Audi Q3 1.5 TFSI S tronic,S,Benzin (Hybridstatus prüfen),110,46100,97.0,74.5,63.9,53.1
+ADAC35_0027,Audi Q3 2.0 TDI S tronic,D,Diesel (Hybridstatus prüfen),110,48400,109.1,80.6,67.7,54.2
+ADAC35_0028,Audi Q3 Sportback 1.5 TFSI e-hybrid S tronic,S/E,Plug-in-Hybrid (Super + Strom),200,52650,106.7,81.5,69.4,57.5
+ADAC35_0029,Audi Q3 Sportback 1.5 TFSI S tronic,S,Benzin (Hybridstatus prüfen),110,47950,105.0,79.7,67.5,55.4
+ADAC35_0030,Audi Q3 Sportback 2.0 TDI S tronic,D,Diesel (Hybridstatus prüfen),110,50250,110.2,81.4,68.5,54.8
+ADAC35_0031,Audi Q4 e-tron,E,BEV,150,47500,102.3,76.3,63.8,50.4
+ADAC35_0032,Audi Q5 2.0 TFSI MHEV plus S tronic,S,Benzin (Hybridstatus prüfen),150,55250,130.8,96.6,80.8,64.1
+ADAC35_0033,Audi Q5 2.0 TDI MHEV plus quattro S tronic,D,Diesel (Hybridstatus prüfen),150,59950,134.5,99.5,82.6,65.4
+ADAC35_0034,Audi Q4 e-tron performance,E,BEV,210,53500,112.5,83.7,69.9,55.4
+ADAC35_0035,Audi Q4 e-tron quattro,E,BEV,220,55900,114.5,84.9,70.7,55.7
+ADAC35_0036,Audi Q4 Sportback e-tron,E,BEV,150,49450,105.2,77.6,64.3,50.4
+ADAC35_0037,Audi Q4 Sportback e-tron performance,E,BEV,210,55450,115.8,85.8,71.5,56.4
+ADAC35_0038,Audi Q4 Sportback e-tron quattro,E,BEV,220,57850,117.9,87.1,72.3,56.8
+ADAC35_0039,Audi Q5 Sportback 2.0 TFSI MHEV plus S tronic,S,Benzin (Hybridstatus prüfen),150,57750,132.6,97.9,82.0,65.0
+ADAC35_0040,Audi Q5 2.0 TFSI e-hybrid quattro S tronic,S/E,Plug-in-Hybrid (Super + Strom),220,65500,141.3,104.3,87.3,69.2
+ADAC35_0041,Audi Q5 Sportback 2.0 TFSI e-hybrid quattro S tronic,S/E,Plug-in-Hybrid (Super + Strom),220,68000,142.7,105.5,88.3,70.1
+ADAC35_0042,Audi Q5 Sportback 2.0 TDI MHEV plus quattro S tronic,D,Diesel (Hybridstatus prüfen),150,62450,136.1,100.7,83.7,66.3
+ADAC35_0043,Audi Q6 e-tron,E,BEV,185,63500,131.8,95.0,78.4,60.4
+ADAC35_0044,Audi Q6 e-tron performance,E,BEV,225,68800,138.9,100.2,82.6,63.7
+ADAC35_0045,Audi Q6 Sportback e-tron,E,BEV,185,65900,132.9,95.9,79.1,61.0
+ADAC35_0046,Audi Q6 Sportback e-tron performance,E,BEV,225,71200,139.9,100.9,83.2,64.2
+ADAC35_0047,Audi Q8 3.0 TFSI e quattro tiptronic,S/E,Plug-in-Hybrid (Super + Strom),290,96200,193.1,143.6,121.9,98.2
+ADAC35_0048,Audi Q8 3.0 TFSI quattro tiptronic,S,Benzin (Hybridstatus prüfen),250,93300,198.9,147.1,123.9,98.9
+ADAC35_0049,Audi Q8 3.0 TDI quattro tiptronic,D,Diesel (Hybridstatus prüfen),170,90200,196.1,142.9,118.5,93.6
+ADAC35_0050,Audi RS5 Avant tiptronic,S/E,Plug-in-Hybrid (Super + Strom),470,107850,188.3,142.2,122.1,100.2
+ADAC35_0051,BMW M3 Competition Touring M xDrive Steptronic,SP,Super Plus (Hybridstatus prüfen),390,108900,217.5,163.1,138.4,112.7
+ADAC35_0052,Audi S6 Avant e-tron quattro,E,BEV,405,101150,186.9,137.1,113.4,88.4
+ADAC35_0053,Mercedes-Benz E 450 All-Terrain Avantgarde Advanced 4MATIC 9G-TRONIC,SP,Super Plus (Hybridstatus prüfen),297,85109,176.3,128.2,105.0,82.9
+ADAC35_0054,Audi SQ6 e-tron quattro,E,BEV,360,93800,172.3,125.7,104.6,82.1
+ADAC35_0055,Audi SQ5 Sportback 3.0 V6 TFSI MHEV plus quattro S tronic,S,Benzin (Hybridstatus prüfen),270,89000,163.8,123.7,105.3,86.0
+ADAC35_0056,Audi SQ6 Sportback e-tron quattro,E,BEV,360,96200,175.0,127.5,106.1,83.1
+ADAC35_0057,BMW 225e Active Tourer xDrive Steptronic (DKG),SP/E,Plug-in-Hybrid (Super Plus + Strom),180,49450,102.6,77.6,65.1,53.3
+ADAC35_0058,BMW 218d Active Tourer Steptronic (DKG),D,Diesel (Hybridstatus prüfen),110,42750,99.3,73.1,60.1,48.0
+ADAC35_0059,BMW 330e Touring Steptronic,SP/E,Plug-in-Hybrid (Super Plus + Strom),215,64000,130.0,96.4,79.7,64.0
+ADAC35_0060,BMW 318i Touring Steptronic,SP,Super Plus (Hybridstatus prüfen),115,47900,112.1,83.5,69.2,55.9
+ADAC35_0061,BMW 318d Touring Steptronic,D,Diesel (Hybridstatus prüfen),110,52400,118.5,86.1,69.9,55.2
+ADAC35_0062,BMW 530e Steptronic,SP/E,Plug-in-Hybrid (Super Plus + Strom),220,66700,147.0,107.3,87.5,69.2
+ADAC35_0063,BMW 520i Steptronic,SP,Super Plus (Hybridstatus prüfen),153,60000,140.1,101.5,82.2,64.3
+ADAC35_0064,BMW 520d Steptronic,D,Diesel (Hybridstatus prüfen),145,62300,149.1,106.7,85.4,65.8
+ADAC35_0065,BMW 530e Touring Steptronic,SP/E,Plug-in-Hybrid (Super Plus + Strom),220,68700,147.7,107.8,88.1,69.7
+ADAC35_0066,BMW 520i Touring Steptronic,SP,Super Plus (Hybridstatus prüfen),153,62000,143.4,104.1,84.4,66.3
+ADAC35_0067,BMW 520d Touring Steptronic,D,Diesel (Hybridstatus prüfen),145,64300,149.5,107.2,85.9,66.4
+ADAC35_0068,BMW 550e Touring xDrive Steptronic,SP/E,Plug-in-Hybrid (Super Plus + Strom),360,80700,165.6,122.0,100.2,80.1
+ADAC35_0069,BMW 750e Design Pure Excellence xDrive Steptronic,SP/E,Plug-in-Hybrid (Super Plus + Strom),360,133900,267.9,192.6,155.3,119.5
+ADAC35_0070,BMW 740 Design Pure Excellence xDrive Steptronic,SP,Super Plus (Hybridstatus prüfen),294,117900,248.8,179.5,145.0,112.2
+ADAC35_0071,BMW 740d Design Pure Excellence xDrive Steptronic,D,Diesel (Hybridstatus prüfen),230,122900,261.6,186.3,148.5,112.9
+ADAC35_0072,BMW i4 eDrive35,E,BEV,210,58200,118.6,86.7,70.6,55.4
+ADAC35_0073,BMW 420i Gran Coupé Steptronic,SP,Super Plus (Hybridstatus prüfen),135,53900,116.6,86.9,72.1,58.3
+ADAC35_0074,BMW 420d Gran Coupé Steptronic,D,Diesel (Hybridstatus prüfen),140,56800,120.8,88.0,71.6,56.8
+ADAC35_0075,BMW i4 eDrive40,E,BEV,250,61300,122.8,89.8,73.2,57.3
+ADAC35_0076,BMW i4 xDrive40,E,BEV,295,64800,132.0,97.1,79.6,62.8
+ADAC35_0077,BMW M440i Gran Coupé xDrive Steptronic Sport,SP,Super Plus (Hybridstatus prüfen),288,77600,152.7,114.4,95.3,77.6
+ADAC35_0078,BMW i5 eDrive40,E,BEV,250,70900,144.7,105.5,85.5,66.4
+ADAC35_0079,BMW i5 Touring eDrive40,E,BEV,250,72900,146.3,107.0,87.0,67.8
+ADAC35_0080,BMW i5 Touring M60 xDrive,E,BEV,442,102200,193.6,141.8,115.3,90.2
+ADAC35_0081,BMW i7 50 Design Pure Excellence xDrive,E,BEV,335,121400,229.2,163.4,130.6,98.8
+ADAC35_0082,BMW iX M70 xDrive,E,BEV,485,126500,217.9,159.0,130.1,102.0
+ADAC35_0083,BMW X6 M60i xDrive Steptronic Sport,SP,Super Plus (Hybridstatus prüfen),390,123500,244.0,182.2,152.2,123.8
+ADAC35_0084,BMW iX xDrive45,E,BEV,300,83500,159.7,117.9,97.3,77.6
+ADAC35_0085,BMW X6 xDrive40i M Sportpaket Steptronic Sport,SP,Super Plus (Hybridstatus prüfen),280,102800,208.0,153.7,127.2,102.1
+ADAC35_0086,BMW X6 xDrive30d M Sportpaket Steptronic Sport,D,Diesel (Hybridstatus prüfen),219,98100,209.5,153.2,125.1,99.5
+ADAC35_0087,BMW iX xDrive60,E,BEV,400,99900,178.4,130.5,106.7,84.0
+ADAC35_0088,BMW iX1 eDrive20,E,BEV,150,49400,97.7,73.5,60.4,48.9
+ADAC35_0089,BMW X2 sDrive20i Steptronic (DKG),SP,Super Plus (Hybridstatus prüfen),125,48600,106.9,80.6,67.0,54.7
+ADAC35_0090,BMW X2 sDrive18d Steptronic (DKG),D,Diesel (Hybridstatus prüfen),110,49200,106.8,79.4,65.8,53.0
+ADAC35_0091,BMW iX1 xDrive30,E,BEV,230,56600,110.4,83.4,68.9,55.8
+ADAC35_0092,BMW iX2 eDrive20,E,BEV,150,51000,103.2,77.3,63.4,50.9
+ADAC35_0093,BMW iX2 xDrive30,E,BEV,230,58100,113.1,85.1,70.1,56.6
+ADAC35_0094,BMW X1 M35i xDrive Steptronic (DKG),SP,Super Plus (Hybridstatus prüfen),221,65600,130.8,99.9,83.8,69.2
+ADAC35_0095,BMW iX3 40,E,BEV,235,63400,126.8,94.2,77.8,62.1
+ADAC35_0096,BMW X3 20d xDrive Steptronic,D,Diesel (Hybridstatus prüfen),145,62800,137.4,100.2,81.8,64.5
+ADAC35_0097,BMW iX3 50 xDrive,E,BEV,345,70900,135.7,101.3,84.0,67.4
+ADAC35_0098,Land Rover Range Rover Velar P400 Dynamic S Automatik,S,Benzin (Hybridstatus prüfen),294,83300,,126.6,,
+ADAC35_0099,BMW X1 xDrive25e Steptronic (DKG),SP/E,Plug-in-Hybrid (Super Plus + Strom),180,51600,105.2,80.0,67.0,55.3
+ADAC35_0100,BMW X1 sDrive18i Steptronic (DKG),SP,Super Plus (Hybridstatus prüfen),100,45100,99.6,75.9,63.6,52.6
+ADAC35_0101,BMW X1 sDrive18d Steptronic (DKG),D,Diesel (Hybridstatus prüfen),110,47700,102.5,75.8,62.5,50.0
+ADAC35_0102,BMW X3 30e xDrive Steptronic,SP/E,Plug-in-Hybrid (Super Plus + Strom),220,66900,139.5,104.2,86.5,69.9
+ADAC35_0103,BYD Atto 2 Comfort,E,BEV,150,41990,93.6,70.3,59.3,47.7
+ADAC35_0104,CUPRA Formentor 1.5 TSI,S,Benzin (Hybridstatus prüfen),110,41970,92.0,70.1,59.7,49.3
+ADAC35_0105,Hyundai Tucson 1.6 CRDi 48V-Mildhybrid Select DCT,D,Diesel (Hybridstatus prüfen),100,40350,97.4,71.5,59.3,47.3
+ADAC35_0106,BYD Atto 3 Evo Design,E,BEV,230,44990,99.2,74.2,62.4,50.0
+ADAC35_0107,VW Tiguan 2.0 TDI SCR Trend DSG,D,Diesel (Hybridstatus prüfen),110,44310,97.0,71.9,60.3,48.3
+ADAC35_0108,BYD Dolphin Comfort,E,BEV,150,33990,80.2,62.0,52.9,43.5
+ADAC35_0109,BMW 116 Steptronic (DKG),SP,Super Plus (Hybridstatus prüfen),90,34250,85.8,65.5,54.9,45.6
+ADAC35_0110,VW Golf 2.0 TDI Trend,D,Diesel (Hybridstatus prüfen),85,33810,81.3,59.8,50.2,40.0
+ADAC35_0111,BYD Dolphin Surf Active (5-Sitzer),E,BEV,65,23490,,50.6,,
+ADAC35_0112,Opel Corsa 1.2 DI Turbo Edition,S,Benzin (Hybridstatus prüfen),74,23340,67.6,51.9,44.7,36.8
+ADAC35_0113,BYD Seal Comfort,E,BEV,170,47990,101.4,75.9,63.9,51.2
+ADAC35_0114,Skoda Superb 1.5 TSI mHEV Essence DSG,S,Benzin (Hybridstatus prüfen),110,40900,97.3,71.3,59.1,46.6
+ADAC35_0115,Skoda Superb 2.0 TDI SCR Essence DSG,D,Diesel (Hybridstatus prüfen),110,45100,106.7,77.8,64.2,50.7
+ADAC35_0116,BYD Sealion 7 Comfort,E,BEV,230,49990,116.8,87.1,73.0,58.2
+ADAC35_0117,Volvo XC90 B5 Core AWD Geartronic,S,Benzin (Hybridstatus prüfen),184,81490,151.8,112.2,93.0,74.0
+ADAC35_0118,Mazda CX-80 3.3 e-Skyactiv D 254 Exclusive-Line AWD Automatik,D,Diesel (Hybridstatus prüfen),187,61250,137.8,100.8,82.6,64.7
+ADAC35_0119,Citroen Berlingo MPV M 136 Standard-Range You,E,BEV,100,35070,88.1,66.2,55.4,44.1
+ADAC35_0120,Citroen Berlingo MPV M Benzin 110 Plus,S,Benzin (Hybridstatus prüfen),81,26370,79.8,61.2,52.0,42.6
+ADAC35_0121,Citroen Berlingo MPV M Diesel 100 You,D,Diesel (Hybridstatus prüfen),75,24320,75.6,57.8,49.0,39.9
+ADAC35_0122,Citroen C5 Aircross Plug-In-Hybrid 225 Plus e-DCS7,S/E,Plug-in-Hybrid (Super + Strom),165,39590,96.0,72.2,60.8,49.0
+ADAC35_0123,Citroen C5 Aircross Hybrid 145 You e-DCS6,S,Benzin (Hybridstatus prüfen),107,33990,86.5,64.8,54.4,43.6
+ADAC35_0124,Citroen e-Berlingo M 136 Standard-Range Plus,E,BEV,100,37620,90.5,67.9,56.7,45.0
+ADAC35_0125,Citroen Berlingo M Diesel 100 Plus,D,Diesel (Hybridstatus prüfen),75,26770,79.1,60.1,50.7,40.9
+ADAC35_0126,Citroen e-C3 113 Standard Range You,E,BEV,83,23450,69.0,52.2,43.6,35.0
+ADAC35_0127,Citroen C3 Turbo 100 You,S,Benzin (Hybridstatus prüfen),74,16290,61.7,46.8,40.6,33.1
+ADAC35_0128,Citroen e-C3 113 Urban Range You,E,BEV,83,20140,64.5,49.0,41.0,33.0
+ADAC35_0129,Citroen e-C3 Aircross 113 Extended-Range Plus,E,BEV,83,31240,77.7,58.5,48.7,38.8
+ADAC35_0130,Citroen C3 Aircross Turbo 100 You,S,Benzin (Hybridstatus prüfen),74,19190,68.0,52.4,44.4,37.0
+ADAC35_0131,Citroen e-C3 Aircross 113 Standard-Range You,E,BEV,83,26640,72.9,55.3,46.3,37.3
+ADAC35_0132,Citroen e-C4 136 Standard-Range You,E,BEV,100,32050,79.0,59.3,49.3,39.2
+ADAC35_0133,Citroen C4 X Hybrid 145 You e-DSC6,S,Benzin (Hybridstatus prüfen),107,27140,74.4,56.6,47.7,38.9
+ADAC35_0134,Citroen e-C4 156 Extended-Range Plus,E,BEV,115,34750,84.5,63.2,52.3,41.4
+ADAC35_0135,Citroen e-C4 X 136 Standard-Range You,E,BEV,100,32750,82.7,61.8,51.1,40.4
+ADAC35_0136,Citroen e-C4 X 156 Extended-Range Plus,E,BEV,115,35450,87.5,65.3,53.9,42.5
+ADAC35_0137,Citroen e-C5 Aircross 210 Komfort-Range You,E,BEV,157,42590,91.9,68.3,56.7,44.7
+ADAC35_0138,Citroen e-C5 Aircross 230 Long-Range Plus,E,BEV,170,49690,100.8,74.8,62.0,48.8
+ADAC35_0139,Citroen e-Jumpy Kombi M (50 kWh),E,BEV,100,45130,122.1,89.6,73.6,57.1
+ADAC35_0140,VW Nutzfahrzeuge T7 Multivan 2.0 TSI OPF Trend DSG,S,Benzin (Hybridstatus prüfen),150,57780,124.9,92.6,77.4,62.7
+ADAC35_0141,"Nissan Primastar Kombi L1H1 2,8t dCi 110 N-Connecta (9-Sitzer)",D,Diesel (Hybridstatus prüfen),81,43887,114.1,84.1,69.1,54.6
+ADAC35_0142,Citroen e-Spacetourer M 136 Standard-Range Plus,E,BEV,100,47130,126.2,92.7,76.3,59.3
+ADAC35_0143,Mercedes-Benz Vito Tourer kompakt 114 CDI 9G-TRONIC,D,Diesel (Hybridstatus prüfen),100,46438,115.8,85.2,69.6,55.3
+ADAC35_0144,CUPRA Born (58 kWh),E,BEV,140,39990,89.0,66.5,55.7,44.5
+ADAC35_0145,CUPRA Leon 1.5 TSI,S,Benzin (Hybridstatus prüfen),110,37790,88.3,66.7,56.5,46.2
+ADAC35_0146,CUPRA Leon 2.0 TDI DSG,D,Diesel (Hybridstatus prüfen),110,43090,97.9,72.1,60.5,48.8
+ADAC35_0147,CUPRA Born (79 kWh) Endurance,E,BEV,170,45990,96.3,71.0,59.0,46.6
+ADAC35_0148,CUPRA Formentor 1.5 e-HYBRID DSG,S/E,Plug-in-Hybrid (Super + Strom),150,50145,99.2,75.3,63.5,51.9
+ADAC35_0149,CUPRA Formentor 2.0 TDI DSG,D,Diesel (Hybridstatus prüfen),110,46590,100.5,74.5,63.2,50.9
+ADAC35_0150,CUPRA Leon 1.5 e-HYBRID DSG,S/E,Plug-in-Hybrid (Super + Strom),150,44715,96.0,72.1,60.4,48.8
+ADAC35_0151,CUPRA Leon Sportstourer 1.5 e-HYBRID DSG,S/E,Plug-in-Hybrid (Super + Strom),150,47005,95.8,72.3,60.7,49.3
+ADAC35_0152,CUPRA Leon Sportstourer 1.5 TSI,S,Benzin (Hybridstatus prüfen),110,40110,90.0,68.0,57.5,47.1
+ADAC35_0153,CUPRA Leon Sportstourer 2.0 TDI DSG,D,Diesel (Hybridstatus prüfen),110,45410,96.7,71.4,60.3,48.9
+ADAC35_0154,CUPRA Raval (52 kWh) Endurance,E,BEV,155,34790,78.4,58.3,48.8,38.8
+ADAC35_0155,Honda Jazz Crosstar 1.5 i-MMD e:HEV Advance,S,Benzin (Hybridstatus prüfen),90,29800,73.8,55.7,46.9,38.5
+ADAC35_0156,CUPRA Tavascan (58 kWh),E,BEV,140,49900,107.8,79.6,66.0,52.0
+ADAC35_0157,Mercedes-Benz GLB 180 Progressive,S,Benzin (Hybridstatus prüfen),115,50397,108.8,80.7,67.0,53.7
+ADAC35_0158,VW Tayron 2.0 TDI SCR Life DSG,D,Diesel (Hybridstatus prüfen),110,50005,108.8,80.4,67.6,54.3
+ADAC35_0159,CUPRA Tavascan (77 kWh) Endurance,E,BEV,210,54400,115.4,85.1,70.6,55.7
+ADAC35_0160,Kia Sorento 1.6 T-GDi Hybrid Vision 2WD Automatik (5-Sitzer),S,Benzin (Hybridstatus prüfen),176,55190,119.8,88.2,73.6,59.1
+ADAC35_0161,Land Rover Discovery Sport D165 Dynamic S AWD Automatik,D,Diesel (Hybridstatus prüfen),120,54200,124.7,92.8,76.2,61.9
+ADAC35_0162,CUPRA Terramar 1.5 e-HYBRID DSG,S/E,Plug-in-Hybrid (Super + Strom),150,52000,101.6,76.6,64.7,52.8
+ADAC35_0163,CUPRA Terramar 1.5 eTSI DSG,S,Benzin (Hybridstatus prüfen),110,45280,97.2,73.7,62.6,51.5
+ADAC35_0164,DS Automobiles DS 3 E-Tense Pallas,E,BEV,115,41910,92.0,69.1,57.2,45.5
+ADAC35_0165,DS Automobiles N°4 Plug-in-Hybrid 225 Pallas eDCT,S/E,Plug-in-Hybrid (Super + Strom),165,46490,104.1,79.1,66.3,53.6
+ADAC35_0166,VW Golf GTI DSG,S,Benzin (Hybridstatus prüfen),195,47290,105.3,79.9,68.2,56.3
+ADAC35_0167,"Fiat 500e (23,8 kWh) Pop",E,BEV,70,25990,65.9,49.6,41.4,33.2
+ADAC35_0168,Fiat 500 Hybrid 3+1 1.0 Firefly Pop,S,Benzin (Hybridstatus prüfen),48,20990,62.8,48.6,42.5,35.6
+ADAC35_0169,Fiat 500e (42 kWh) Pop,E,BEV,87,30990,74.0,55.1,45.8,36.5
+ADAC35_0170,"Fiat 500e 3+1 (23,8 kWh) Pop",E,BEV,70,26990,67.4,50.6,42.3,33.8
+ADAC35_0171,Fiat 500e 3+1 (42 kWh) Pop,E,BEV,87,31990,75.7,56.4,46.9,37.4
+ADAC35_0172,"Fiat 500e Cabrio (23,8 kWh) Pop",E,BEV,70,28990,70.2,52.7,43.9,35.1
+ADAC35_0173,Fiat 500 Hybrid Cabrio 1.0 Firefly Pop,S,Benzin (Hybridstatus prüfen),48,22990,65.5,50.7,44.2,37.1
+ADAC35_0174,Fiat 500e Cabrio (42 kWh) Pop,E,BEV,87,33990,79.4,59.0,48.9,38.8
+ADAC35_0175,Fiat 600e Pop,E,BEV,115,31990,81.4,61.1,50.9,40.6
+ADAC35_0176,Fiat 600 1.2 Turbo 74 Pop,S,Benzin (Hybridstatus prüfen),74,24490,78.9,61.1,52.0,42.5
+ADAC35_0177,Fiat Grande Panda Electric Pop,E,BEV,83,25990,71.0,54.2,45.8,37.2
+ADAC35_0178,Fiat Grande Panda 1.2 Turbo Pop,S,Benzin (Hybridstatus prüfen),74,19990,71.1,55.8,48.0,39.7
+ADAC35_0179,Ford Capri Extended Range (77 kWh) Select AWD,E,BEV,250,55400,114.3,84.0,69.6,54.9
+ADAC35_0180,Ford Capri Extended Range (79 kWh) Select,E,BEV,210,51400,108.5,79.4,65.5,51.4
+ADAC35_0181,Mazda CX-60 3.3 e-Skyactiv D 200 Prime-Line Automatik,D,Diesel (Hybridstatus prüfen),147,52150,116.1,85.2,70.1,55.2
+ADAC35_0182,Ford Capri Standard Range (58 kWh) Style,E,BEV,140,42400,96.7,70.5,58.1,45.4
+ADAC35_0183,Peugeot 408 1.2 Hybrid 145 Allure Plus e-DSC6,S,Benzin (Hybridstatus prüfen),107,42420,,71.5,,
+ADAC35_0184,Skoda Kodiaq 2.0 TDI Selection DSG,D,Diesel (Hybridstatus prüfen),110,47700,112.5,82.6,68.5,54.1
+ADAC35_0185,Ford E-Tourneo Courier Trend,E,BEV,100,36830,82.0,61.6,51.6,41.4
+ADAC35_0186,Ford Tourneo Courier 1.0 EcoBoost Start/Stopp Trend,S,Benzin (Hybridstatus prüfen),92,25450,75.4,57.4,49.2,40.7
+ADAC35_0187,Ford E-Tourneo Custom 340 L1 BEV Trend,E,BEV,160,61702,132.3,94.9,76.6,58.5
+ADAC35_0188,Ford Tourneo Custom 320 L1 2.0 EcoBlue Trend,D,Diesel (Hybridstatus prüfen),100,50992,126.5,92.8,76.1,60.1
+ADAC35_0189,Ford E-Transit Custom Kombi 340 L1 BEV Trend,E,BEV,100,59262,139.0,99.0,79.4,59.9
+ADAC35_0190,Ford Transit Custom Kombi 320 L1 2.0 EcoBlue Trend,D,Diesel (Hybridstatus prüfen),81,51230,135.9,99.2,80.9,63.5
+ADAC35_0191,Ford Explorer EV Extended Range (77 kWh) Select AWD,E,BEV,250,52900,111.4,82.2,68.3,54.1
+ADAC35_0192,Ford Explorer EV Extended Range (79 kWh) Select,E,BEV,210,48900,105.2,77.3,64.1,50.5
+ADAC35_0193,VW Tayron 1.5 eTSI Life DSG,S,Benzin (Hybridstatus prüfen),110,47470,101.9,75.8,64.1,52.0
+ADAC35_0194,Ford Explorer EV Standard Range (58 kWh) Style,E,BEV,140,39900,94.6,69.1,57.0,44.7
+ADAC35_0195,Opel Grandland 1.2 DI Turbo Hybrid Edition eDCT,S,Benzin (Hybridstatus prüfen),107,38390,98.3,73.2,61.6,48.7
+ADAC35_0196,Ford Kuga 2.5 PHEV Style CVT,S/E,Plug-in-Hybrid (Super + Strom),178,45500,104.2,78.3,65.9,53.7
+ADAC35_0197,Ford Kuga 1.5 EcoBoost Style,S,Benzin (Hybridstatus prüfen),111,37950,91.2,68.7,58.0,47.3
+ADAC35_0198,Ford Kuga Active X 2.5 PHEV CVT,S/E,Plug-in-Hybrid (Super + Strom),178,52650,113.1,84.7,71.1,57.7
+ADAC35_0199,Ford Kuga Active X 1.5 EcoBoost,S,Benzin (Hybridstatus prüfen),111,45700,98.1,73.8,62.3,50.8
+ADAC35_0200,Ford Mustang Mach-E Extended Range GT AWD,E,BEV,358,78000,154.6,113.7,94.1,74.2
+ADAC35_0201,Ford Mustang Mach-E Extended Range Premium,E,BEV,203,59200,120.5,89.5,74.7,59.2
+ADAC35_0202,Skoda Kodiaq RS 4x4 DSG,S,Benzin (Hybridstatus prüfen),195,59000,130.7,97.8,82.3,66.4
+ADAC35_0203,Ford Mustang Mach-E Standard Range,E,BEV,197,56500,117.5,87.5,73.2,58.2
+ADAC35_0204,Kia Sorento 2.2 CRDi Vision AWD DCT8 (5-Sitzer),D,Diesel (Hybridstatus prüfen),142,56690,127.5,93.2,77.3,61.7
+ADAC35_0205,Ford Puma Gen-E,E,BEV,124,36900,83.4,60.6,49.8,38.8
+ADAC35_0206,Ford Tourneo Connect 1.5 EcoBoost PHEV Trend Automatik,S/E,Plug-in-Hybrid (Super + Strom),110,43550,,75.1,,
+ADAC35_0207,Ford Tourneo Connect 1.5 EcoBoost Trend,S,Benzin (Hybridstatus prüfen),85,32450,86.5,65.8,55.7,46.5
+ADAC35_0208,Ford Tourneo Connect 2.0 EcoBlue Trend,D,Diesel (Hybridstatus prüfen),75,34050,92.7,68.7,57.5,46.2
+ADAC35_0209,Ford Tourneo Custom 340 L1 2.5 Duratec PHEV Trend Automatik,S/E,Plug-in-Hybrid (Super + Strom),171,54859,128.5,93.5,76.8,60.0
+ADAC35_0210,Ford Transit Custom Kombi 340 L1 2.5 Duratec PHEV Trend Automatik,S/E,Plug-in-Hybrid (Super + Strom),171,56823,140.4,101.3,82.7,63.7
+ADAC35_0211,Honda CR-V 2.0 i-MMD e:PHEV Elegance Tech 2WD,S/E,Plug-in-Hybrid (Super + Strom),135,54400,111.5,82.6,68.5,54.6
+ADAC35_0212,Honda CR-V 2.0 i-MMD e:HEV Elegance 2WD,S,Benzin (Hybridstatus prüfen),135,46900,102.5,76.5,63.8,51.3
+ADAC35_0213,Hyundai Inster (42 kWh) Select,E,BEV,71,24650,66.2,49.8,42.2,34.1
+ADAC35_0214,Hyundai Bayon 1.0 T-GDI Select,S,Benzin (Hybridstatus prüfen),66,23900,68.8,52.4,44.8,37.6
+ADAC35_0215,"Hyundai IONIQ 3 (42,2 kWh) Select",E,BEV,108,28950,80.3,59.8,50.1,40.0
+ADAC35_0216,Hyundai Kona 1.0 T-GDI Select,S,Benzin (Hybridstatus prüfen),85,27950,76.4,58.5,50.1,42.0
+ADAC35_0217,Hyundai IONIQ 5 (63 kWh) 2WD,E,BEV,125,45750,100.2,73.1,61.0,48.1
+ADAC35_0218,Hyundai Santa Fe 1.6 T-GDI HEV Signature 2WD Automatik (5-Sitzer),S,Benzin (Hybridstatus prüfen),176,60650,139.5,102.7,85.3,67.9
+ADAC35_0219,Hyundai IONIQ 6 (63 kWh),E,BEV,125,45750,99.6,71.9,59.2,46.0
+ADAC35_0220,Hyundai IONIQ 9 (7-Sitzer),E,BEV,160,70850,147.1,105.9,86.7,66.9
+ADAC35_0221,Hyundai Kona Elektro (49 kWh) Select,E,BEV,99,38340,81.6,60.7,50.9,40.8
+ADAC35_0222,Hyundai Nexo,W,Wasserstoff,150,69900,137.0,99.1,81.1,62.6
+ADAC35_0223,Hyundai Santa Fe 1.6 T-GDI Plug-in-Hybrid Signature 4WD Automatik (5-Sitzer),S/E,Plug-in-Hybrid (Super + Strom),212,65250,143.9,105.9,88.1,70.1
+ADAC35_0224,Hyundai Staria Elektro (84 kWh) Trend,E,BEV,160,57450,119.5,87.4,72.8,57.5
+ADAC35_0225,VW Nutzfahrzeuge T7 Multivan 2.0 TDI SCR Trend DSG,D,Diesel (Hybridstatus prüfen),110,57465,120.8,87.9,72.5,57.5
+ADAC35_0226,Hyundai Tucson 1.6 T-GDI PHEV Select Automatik,S/E,Plug-in-Hybrid (Super + Strom),212,45690,98.2,73.1,61.4,49.6
+ADAC35_0227,Hyundai Tucson 1.6 T-GDI Select,S,Benzin (Hybridstatus prüfen),110,36490,91.1,68.8,58.4,47.9
+ADAC35_0228,Jeep Compass Elektro (74 kWh) Altitude,E,BEV,157,47900,98.0,72.9,60.9,48.5
+ADAC35_0229,Jeep Compass 1.2 e-Hybrid Altitude DCT6,S,Benzin (Hybridstatus prüfen),107,39900,96.6,71.7,60.4,49.5
+ADAC35_0230,Jeep Compass Elektro (96 kWh) Altitude,E,BEV,170,51900,102.8,76.3,63.7,50.6
+ADAC35_0231,"Kia EV2 (42,2 kWh) Light",E,BEV,108,26600,72.2,53.9,45.4,36.7
+ADAC35_0232,Kia Stonic 1.0 T-GDI 100 Core,S,Benzin (Hybridstatus prüfen),74,23790,67.5,51.4,44.0,36.8
+ADAC35_0233,"Kia EV3 (58,3 kWh) Air",E,BEV,150,35990,85.5,63.2,52.8,42.2
+ADAC35_0234,Kia Seltos 1.6 T-GDI Vision,S,Benzin (Hybridstatus prüfen),132,34190,94.8,70.8,60.0,48.9
+ADAC35_0235,Kia Sportage 1.6 CRDI EcoDynamics+ Vision 2WD,D,Diesel (Hybridstatus prüfen),100,37840,89.4,65.7,54.9,44.0
+ADAC35_0236,Kia EV3 GT AWD,E,BEV,215,53990,115.3,86.2,72.4,58.4
+ADAC35_0237,"Kia EV4 (58,3 kWh) Air",E,BEV,150,37590,92.7,68.1,56.4,44.6
+ADAC35_0238,Kia K4 1.0 T-GDI Core,S,Benzin (Hybridstatus prüfen),85,28890,82.5,62.1,52.4,43.0
+ADAC35_0239,"Kia EV4 Fastback (58,3 kWh) Earth",E,BEV,150,41490,97.4,71.4,59.1,46.5
+ADAC35_0240,Audi A3 Limousine 1.5 TFSI,S,Benzin (Hybridstatus prüfen),85,32650,82.1,62.0,52.4,42.7
+ADAC35_0241,Audi A3 Limousine 2.0 TDI,D,Diesel (Hybridstatus prüfen),85,36000,88.2,64.8,54.3,43.2
+ADAC35_0242,Kia EV4 GT AWD,E,BEV,215,57840,121.7,90.6,75.8,60.7
+ADAC35_0243,"Kia EV5 (81,4 kWh) Air",E,BEV,160,45990,100.1,74.4,62.3,50.0
+ADAC35_0244,Kia EV5 GT AWD,E,BEV,225,59990,121.2,91.0,76.6,62.0
+ADAC35_0245,Kia EV6 (63 kWh) Air,E,BEV,125,44990,104.7,76.3,63.6,50.1
+ADAC35_0246,"Kia EV9 (99,8 kWh) Air",E,BEV,150,66690,137.2,99.3,81.9,63.7
+ADAC35_0247,Kia EV9 GT AWD (7-Sitzer),E,BEV,374,90490,176.3,130.0,108.6,86.4
+ADAC35_0248,Mercedes-Benz GLE 350 d 4MATIC 9G-TRONIC,D,Diesel (Hybridstatus prüfen),227,92064,184.4,136.2,112.2,90.9
+ADAC35_0249,"Kia PV5 Passenger (51,5 kWh) Essential (5-Sitzer)",E,BEV,89,38390,95.5,69.7,58.0,46.2
+ADAC35_0250,Renault Trafic Combi Blue dCi 110 Authentic,D,Diesel (Hybridstatus prüfen),81,40329,107.3,79.8,66.0,52.5
+ADAC35_0251,Kia Sorento 1.6 T-GDI Plug-in-Hybrid Vision AWD Automatik (5-Sitzer),S/E,Plug-in-Hybrid (Super + Strom),212,61140,126.5,92.8,77.4,61.9
+ADAC35_0252,Kia Sportage 1.6 T-GDI Plug-In Hybrid Core 2WD Automatik,S/E,Plug-in-Hybrid (Super + Strom),212,43100,95.9,71.1,59.7,48.3
+ADAC35_0253,Kia Sportage 1.6 T-GDI Core 2WD,S,Benzin (Hybridstatus prüfen),110,33990,88.1,66.4,56.4,46.5
+ADAC35_0254,Land Rover Defender 110 P300e S AWD Automatik,S/E,Plug-in-Hybrid (Super + Strom),221,83800,167.3,127.6,108.3,89.9
+ADAC35_0255,Land Rover Discovery D250 S AWD Automatik,D,Diesel (Hybridstatus prüfen),183,78600,174.8,129.5,107.4,85.9
+ADAC35_0256,Land Rover Discovery Sport P270e Dynamic S AWD Automatik,S/E,Plug-in-Hybrid (Super + Strom),198,62300,125.5,95.9,80.3,66.6
+ADAC35_0257,Land Rover Range Rover Evoque P270e Dynamic S AWD Automatik,S/E,Plug-in-Hybrid (Super + Strom),198,62100,131.9,98.8,81.9,66.5
+ADAC35_0258,Land Rover Range Rover Evoque P160 Dynamic S FWD Automatik,S,Benzin (Hybridstatus prüfen),118,51100,121.3,92.6,76.7,63.3
+ADAC35_0259,Land Rover Range Rover Evoque D165 Dynamic S AWD Automatik,D,Diesel (Hybridstatus prüfen),120,55300,126.5,95.0,77.8,62.9
+ADAC35_0260,Land Rover Range Rover P460e SE Automatik,S/E,Plug-in-Hybrid (Super + Strom),338,152400,274.2,199.6,164.4,127.8
+ADAC35_0261,Land Rover Range Rover P380 SE Automatik,S,Benzin (Hybridstatus prüfen),280,151200,281.5,204.5,168.1,130.2
+ADAC35_0262,Land Rover Range Rover D300 SE Automatik,D,Diesel (Hybridstatus prüfen),221,146100,281.4,202.1,163.3,125.2
+ADAC35_0263,Land Rover Range Rover Sport P460e S Automatik,S/E,Plug-in-Hybrid (Super + Strom),338,106500,211.1,155.6,129.2,101.7
+ADAC35_0264,Land Rover Range Rover Sport P380 S Automatik,S,Benzin (Hybridstatus prüfen),280,101900,212.6,156.5,129.7,101.9
+ADAC35_0265,Land Rover Range Rover Velar P400e Plug-in-Hybrid Dynamic S Automatik,S/E,Plug-in-Hybrid (Super + Strom),297,83800,,119.0,,
+ADAC35_0266,Land Rover Range Rover Velar D200 Dynamic S Automatik,D,Diesel (Hybridstatus prüfen),150,72800,,112.5,,
+ADAC35_0267,Lexus NX 450h+ E-FOUR Automatik,S/E,Plug-in-Hybrid (Super + Strom),215,60290,126.5,93.4,78.0,62.3
+ADAC35_0268,Volvo XC60 B5 Mild-Hybrid Core AWD Geartronic,S,Benzin (Hybridstatus prüfen),184,59990,,89.6,,
+ADAC35_0269,Lexus RX 450h+ Comfort AWD CVT,S/E,Plug-in-Hybrid (Super + Strom),215,76650,158.2,114.8,94.7,74.2
+ADAC35_0270,Audi Q7 3.0 TDI MHEV plus quattro tiptronic (5-Sitzer),D,Diesel (Hybridstatus prüfen),180,87900,179.0,130.7,108.4,86.4
+ADAC35_0271,Mazda 6e 258 Takumi,E,BEV,190,47490,103.8,76.2,62.7,49.4
+ADAC35_0272,Skoda Octavia RS DSG,S,Benzin (Hybridstatus prüfen),195,49490,102.0,77.9,66.6,55.5
+ADAC35_0273,Mercedes-Benz C 200 d Avantgarde 9G-TRONIC,D,Diesel (Hybridstatus prüfen),137,53336,128.9,93.0,74.9,58.4
+ADAC35_0274,Mazda CX-60 2.5 e-Skyactiv PHEV Prime-Line AWD Automatik,S/E,Plug-in-Hybrid (Super + Strom),241,50950,113.2,85.7,72.2,59.1
+ADAC35_0275,Mazda CX-5 2.5 e-SKYACTIV-G 141 Prime-Line SKYACTIV-Drive,S,Benzin (Hybridstatus prüfen),104,35990,98.9,74.1,61.8,49.8
+ADAC35_0276,Mazda CX-6e Takumi,E,BEV,190,49990,104.3,77.0,63.9,50.8
+ADAC35_0277,Mazda CX-80 2.5 e-Skyactiv PHEV Exclusive-Line AWD Automatik,S/E,Plug-in-Hybrid (Super + Strom),241,57550,128.8,96.6,80.8,65.4
+ADAC35_0278,Mercedes-Benz A 250 e 8G-DCT,S/E,Plug-in-Hybrid (Super + Strom),160,44274,98.5,74.5,62.6,51.4
+ADAC35_0279,Mercedes-Benz A 180 7G-DCT,S,Benzin (Hybridstatus prüfen),110,37997,89.8,68.0,57.0,47.0
+ADAC35_0280,Mercedes-Benz A 180 d 8G-DCT,D,Diesel (Hybridstatus prüfen),85,39514,98.8,72.4,59.2,47.2
+ADAC35_0281,Mercedes-Benz C 400 elektrisch Avantgarde 4MATIC,E,BEV,360,67711,136.8,100.4,81.7,63.9
+ADAC35_0282,BMW M3,SP,Super Plus (Hybridstatus prüfen),353,96500,204.9,153.7,130.6,106.5
+ADAC35_0283,Mercedes-Benz CLA Coupé 200 elektrisch Progressive,E,BEV,165,49421,105.3,77.5,62.7,49.0
+ADAC35_0284,Mercedes-Benz CLA Coupé 180 Progressive 8G-eDCT,S,Benzin (Hybridstatus prüfen),115,46243,105.3,79.4,66.0,53.7
+ADAC35_0285,Mercedes-Benz CLA Coupé 250 elektrisch Progressive,E,BEV,200,52872,108.5,79.9,64.7,50.6
+ADAC35_0286,Mercedes-Benz CLA Coupé 250+ elektrisch Progressive,E,BEV,200,55728,111.9,82.4,66.7,52.1
+ADAC35_0287,Mercedes-Benz CLA Shooting Brake 200 elektrisch Progressive,E,BEV,165,50789,102.6,77.3,63.4,50.8
+ADAC35_0288,Mercedes-Benz CLA Shooting Brake 180 Progressive 8G-eDCT,S,Benzin (Hybridstatus prüfen),115,47612,104.4,79.0,66.0,53.9
+ADAC35_0289,Mercedes-Benz CLA Shooting Brake 250 elektrisch Progressive,E,BEV,200,54240,106.6,80.3,65.8,52.7
+ADAC35_0290,Mercedes-Benz CLA Shooting Brake 250+ elektrisch Progressive,E,BEV,200,57096,110.2,82.9,67.9,54.3
+ADAC35_0291,Mercedes-Benz CLE 300 e Coupé AMG Line Advanced 4MATIC 9G-TRONIC,S/E,Plug-in-Hybrid (Super + Strom),230,70049,150.0,110.9,91.9,73.7
+ADAC35_0292,Mercedes-Benz CLE 180 Coupé Avantgarde Advanced 9G-TRONIC,S,Benzin (Hybridstatus prüfen),142,54419,128.2,94.3,77.8,62.2
+ADAC35_0293,Mercedes-Benz CLE 220 d Coupé Avantgarde Advanced 9G-TRONIC,D,Diesel (Hybridstatus prüfen),162,61856,140.0,101.0,81.3,63.6
+ADAC35_0294,Mercedes-Benz E 300 de All-Terrain Avantgarde Advanced 4MATIC 9G-TRONIC,D/E,Plug-in-Hybrid (Diesel + Strom),230,81277,172.0,125.0,101.4,80.3
+ADAC35_0295,Mercedes-Benz E 220 d All-Terrain Avantgarde Advanced 4MATIC 9G-TRONIC,D,Diesel (Hybridstatus prüfen),162,73602,160.7,114.6,91.3,70.1
+ADAC35_0296,Mercedes-Benz E 300 de Avantgarde Advanced 9G-TRONIC,D/E,Plug-in-Hybrid (Diesel + Strom),230,71519,160.4,116.2,93.7,73.5
+ADAC35_0297,Mercedes-Benz E 200 Avantgarde Advanced 9G-TRONIC,S,Benzin (Hybridstatus prüfen),167,61523,149.1,107.4,87.1,67.8
+ADAC35_0298,Mercedes-Benz E 200 d Avantgarde Advanced 9G-TRONIC,D,Diesel (Hybridstatus prüfen),137,58429,148.4,105.7,84.1,64.4
+ADAC35_0299,Mercedes-Benz E 300 de T-Modell Avantgarde Advanced 9G-TRONIC,D/E,Plug-in-Hybrid (Diesel + Strom),230,74018,162.7,118.0,95.3,75.0
+ADAC35_0300,Mercedes-Benz E 200 T-Modell Avantgarde Advanced 9G-TRONIC,S,Benzin (Hybridstatus prüfen),167,64022,148.4,107.3,87.3,68.3
+ADAC35_0301,Mercedes-Benz E 200 d T-Modell Avantgarde Advanced 9G-TRONIC,D,Diesel (Hybridstatus prüfen),137,60928,146.2,104.5,83.4,64.2
+ADAC35_0302,Mercedes-Benz E 300 e Avantgarde Advanced 9G-TRONIC,S/E,Plug-in-Hybrid (Super + Strom),230,69615,154.5,112.3,91.5,72.0
+ADAC35_0303,Mercedes-Benz E 300 e T-Modell Avantgarde Advanced 9G-TRONIC,S/E,Plug-in-Hybrid (Super + Strom),230,72114,156.7,114.2,93.2,73.5
+ADAC35_0304,Mercedes-Benz E 53 Hybrid AMG T-Modell Advanced Plus 4MATIC SPEEDSHIFT TCT 9G,SP/E,Plug-in-Hybrid (Super Plus + Strom),430,111741,230.7,167.6,137.7,108.9
+ADAC35_0305,Mercedes-Benz EQE 300 Electric Art,E,BEV,195,67187,150.8,109.5,88.2,68.4
+ADAC35_0306,Mercedes-Benz EQE 350+ Electric Art,E,BEV,235,71412,156.6,113.6,91.5,70.9
+ADAC35_0307,Mercedes-Benz EQE SUV 300 Electric Art Advanced,E,BEV,195,83479,150.3,110.3,90.1,71.1
+ADAC35_0308,Mercedes-Benz GLE 450 4MATIC 9G-TRONIC,SP,Super Plus (Hybridstatus prüfen),297,95164,191.4,142.9,119.4,97.1
+ADAC35_0309,Mercedes-Benz EQE SUV 350+ Electric Art Advanced,E,BEV,235,86811,154.5,113.4,92.7,73.1
+ADAC35_0310,Mercedes-Benz EQE SUV 53 AMG Premium 4MATIC+,E,BEV,460,139438,231.5,170.2,139.7,110.3
+ADAC35_0311,Mercedes-Benz GLE 53 AMG 4MATIC+ SPEEDSHIFT TCT 9G,SP,Super Plus (Hybridstatus prüfen),347,126372,239.3,177.8,147.9,119.5
+ADAC35_0312,Mercedes-Benz EQS 400 Electric Art,E,BEV,270,94403,185.3,132.1,104.8,79.1
+ADAC35_0313,Porsche Panamera PDK,SP,Super Plus (Hybridstatus prüfen),260,118800,215.8,158.9,134.2,107.1
+ADAC35_0314,Mercedes-Benz EQS 450+ Electric Art,E,BEV,300,108635,204.2,145.0,114.8,86.1
+ADAC35_0315,Mercedes-Benz EQS SUV 450+ Electric Art Advanced,E,BEV,265,110991,203.0,146.7,118.3,91.2
+ADAC35_0316,Mercedes-Benz GLS 450 4MATIC 9G-TRONIC,S,Benzin (Hybridstatus prüfen),297,111551,206.7,153.9,128.5,104.2
+ADAC35_0317,Mercedes-Benz GLS 350 d 4MATIC 9G-TRONIC,D,Diesel (Hybridstatus prüfen),247,108106,202.1,148.9,122.4,98.8
+ADAC35_0318,Mercedes-Benz eVito 126 Tourer lang (60 kWh),E,BEV,150,53843,138.5,101.4,83.1,65.4
+ADAC35_0319,Mercedes-Benz V 300 lang 9G-TRONIC,S,Benzin (Hybridstatus prüfen),170,65083,140.3,104.3,86.6,70.0
+ADAC35_0320,Mercedes-Benz eVito 129 Tourer lang (90 kWh),E,BEV,150,57142,143.2,104.6,85.7,67.2
+ADAC35_0321,Mercedes-Benz G 580 EQ Station-Wagen lang,E,BEV,432,143669,219.0,160.1,130.5,105.3
+ADAC35_0322,Mercedes-Benz G 500 Station-Wagen lang 9G-TRONIC,SP,Super Plus (Hybridstatus prüfen),347,137052,221.1,164.3,136.8,111.9
+ADAC35_0323,Mercedes-Benz G 450 d Station-Wagen lang 9G-TRONIC,D,Diesel (Hybridstatus prüfen),285,127592,212.2,156.6,128.8,104.6
+ADAC35_0324,Mercedes-Benz GLA 250 e 8G-DCT,S/E,Plug-in-Hybrid (Super + Strom),160,51949,109.1,82.5,69.0,56.7
+ADAC35_0325,Mercedes-Benz GLA 180 7G-DCT,S,Benzin (Hybridstatus prüfen),110,45309,104.1,78.5,65.5,53.7
+ADAC35_0326,Mercedes-Benz GLA 180 d 8G-DCT,D,Diesel (Hybridstatus prüfen),85,46642,107.9,79.6,65.4,52.4
+ADAC35_0327,Mercedes-Benz GLB 200 elektrisch Progressive,E,BEV,165,53455,115.1,85.2,69.2,54.4
+ADAC35_0328,Mercedes-Benz GLC 200 d Edition Avantgarde 4MATIC 9G-TRONIC,D,Diesel (Hybridstatus prüfen),137,60755,124.8,91.5,74.5,59.6
+ADAC35_0329,Mercedes-Benz GLB 250 elektrisch Progressive,E,BEV,200,56549,117.6,87.2,70.9,55.8
+ADAC35_0330,Mercedes-Benz GLB 250+ elektrisch Progressive,E,BEV,200,59048,120.8,89.5,72.8,57.4
+ADAC35_0331,Mercedes-Benz GLC 250 elektrisch Avantgarde,E,BEV,260,64736,132.8,97.0,78.7,61.1
+ADAC35_0332,Mercedes-Benz GLC Coupé 200 Edition Avantgarde 4MATIC 9G-TRONIC,S,Benzin (Hybridstatus prüfen),167,65289,130.9,97.4,81.0,65.6
+ADAC35_0333,Mercedes-Benz GLC Coupé 200 d Edition Avantgarde 4MATIC 9G-TRONIC,D,Diesel (Hybridstatus prüfen),137,63552,127.4,93.2,75.9,60.5
+ADAC35_0334,Mercedes-Benz GLC 300 de Edition Avantgarde 4MATIC 9G-TRONIC,D/E,Plug-in-Hybrid (Diesel + Strom),245,72477,139.4,103.5,85.2,69.1
+ADAC35_0335,Mercedes-Benz GLC 200 Edition Avantgarde 4MATIC 9G-TRONIC,S,Benzin (Hybridstatus prüfen),167,62505,126.6,94.6,78.9,64.2
+ADAC35_0336,Mercedes-Benz GLC 300 e Edition Avantgarde 4MATIC 9G-TRONIC,S/E,Plug-in-Hybrid (Super + Strom),230,70930,133.8,100.5,83.9,68.5
+ADAC35_0337,Mercedes-Benz GLC 400 elektrisch Avantgarde 4MATIC,E,BEV,360,72471,141.3,103.8,84.6,66.2
+ADAC35_0338,Mercedes-Benz GLC Coupé 300 de Edition Avantgarde 4MATIC 9G-TRONIC,D/E,Plug-in-Hybrid (Diesel + Strom),245,74750,138.6,103.2,85.2,69.3
+ADAC35_0339,Mercedes-Benz GLC Coupé 300 e Edition Avantgarde 4MATIC 9G-TRONIC,S/E,Plug-in-Hybrid (Super + Strom),230,72965,137.7,103.0,85.8,69.8
+ADAC35_0340,Mercedes-Benz GLE 450 e 4MATIC 9G-TRONIC,SP/E,Plug-in-Hybrid (Super Plus + Strom),320,95176,184.7,137.8,115.1,93.6
+ADAC35_0341,Mercedes-Benz GLE 450 e AMG Line 4MATIC 9G-TRONIC,SP/E,Plug-in-Hybrid (Super Plus + Strom),320,100739,190.6,141.8,118.3,95.9
+ADAC35_0342,Mercedes-Benz GLE 350 d AMG Line 4MATIC 9G-TRONIC,D,Diesel (Hybridstatus prüfen),227,99163,191.8,141.3,116.2,93.8
+ADAC35_0343,Mercedes-Benz GLE 53 Hybrid AMG 4MATIC+ SPEEDSHIFT TCT 9G,SP/E,Plug-in-Hybrid (Super Plus + Strom),430,128782,237.7,176.3,146.3,117.9
+ADAC35_0344,Mercedes-Benz GLE 53 AMG 4MATIC+ SPEEDSHIFT TCT 9G,SP,Super Plus (Hybridstatus prüfen),347,120047,212.4,159.9,135.0,112.1
+ADAC35_0345,Mercedes-Benz GLE 53 Hybrid AMG 4MATIC+ SPEEDSHIFT TCT 9G,SP/E,Plug-in-Hybrid (Super Plus + Strom),430,135107,244.7,181.1,150.0,120.6
+ADAC35_0346,Mercedes-Benz S 450 e 9G-TRONIC,S/E,Plug-in-Hybrid (Super + Strom),320,130662,252.8,180.8,145.0,111.0
+ADAC35_0347,Mercedes-Benz S 450 4MATIC 9G-TRONIC,S,Benzin (Hybridstatus prüfen),297,129567,252.3,180.3,144.6,110.5
+ADAC35_0348,Mercedes-Benz S 350 d 4MATIC 9G-TRONIC,D,Diesel (Hybridstatus prüfen),247,121356,246.8,175.0,138.5,104.8
+ADAC35_0349,MG HS 1.5T GDI PHEV Comfort Automatik,S/E,Plug-in-Hybrid (Super + Strom),200,39990,101.2,76.9,64.8,52.6
+ADAC35_0350,MG MG4 EV (64 kWh) Premium,E,BEV,140,42990,99.6,74.4,61.7,48.8
+ADAC35_0351,MG MG4 EV (77 kWh) Premium,E,BEV,180,44990,100.6,75.0,62.1,49.0
+ADAC35_0352,MG MG4 EV Urban (43 kWh) Active,E,BEV,110,24990,76.4,57.1,47.5,37.6
+ADAC35_0353,Skoda Scala 1.0 TSI Essence,S,Benzin (Hybridstatus prüfen),70,25000,67.1,51.0,43.3,35.5
+ADAC35_0354,SEAT Leon 2.0 TDI Style,D,Diesel (Hybridstatus prüfen),85,33230,86.3,63.2,52.8,41.9
+ADAC35_0355,MG MG4 EV Urban (54 kWh) Comfort,E,BEV,118,28490,80.4,60.1,49.9,39.4
+ADAC35_0356,Hyundai i30 1.0 T-GDI Trend,S,Benzin (Hybridstatus prüfen),85,28650,79.1,59.6,50.4,41.5
+ADAC35_0357,MG MGS5 EV Long Range Comfort,E,BEV,170,42990,105.2,77.7,63.9,49.8
+ADAC35_0358,Volvo XC40 B3 Essential DKG,S,Benzin (Hybridstatus prüfen),120,43990,98.4,74.9,63.0,51.0
+ADAC35_0359,MG MGS5 EV Standard Range Comfort,E,BEV,125,37990,98.5,73.0,60.1,47.1
+ADAC35_0360,MINI Aceman E Essential Trim,E,BEV,135,31000,75.2,56.6,48.1,38.5
+ADAC35_0361,Peugeot 2008 1.2 Turbo 100 Style,S,Benzin (Hybridstatus prüfen),74,28890,76.7,59.4,50.7,42.0
+ADAC35_0362,MINI Aceman John Cooper Works,E,BEV,190,43500,93.3,70.9,60.5,48.9
+ADAC35_0363,MINI Aceman SE Essential Trim,E,BEV,160,34500,79.0,59.6,50.7,40.6
+ADAC35_0364,MINI Cooper E Essential Trim,E,BEV,135,27500,66.6,50.3,43.1,34.7
+ADAC35_0365,MINI Cooper One Essential Trim Steptronic (DKG),S,Benzin (Hybridstatus prüfen),90,25500,69.0,52.8,46.0,38.4
+ADAC35_0366,MINI Cooper John Cooper Works Electric,E,BEV,190,40000,82.4,61.9,52.7,42.1
+ADAC35_0367,MINI Cooper John Cooper Works,S,Benzin (Hybridstatus prüfen),170,40000,88.6,68.0,58.9,49.1
+ADAC35_0368,MINI Cooper SE Essential Trim,E,BEV,160,31000,70.6,52.9,45.1,36.0
+ADAC35_0369,MINI Countryman E Essential Trim,E,BEV,150,37100,84.7,62.1,51.9,40.6
+ADAC35_0370,MINI Countryman One Essential Trim Steptronic (DKG),SP,Super Plus (Hybridstatus prüfen),90,35100,89.1,67.3,57.8,47.4
+ADAC35_0371,MINI Countryman D Essential Trim Steptronic (DKG),D,Diesel (Hybridstatus prüfen),120,38600,96.0,69.9,58.7,46.3
+ADAC35_0372,MINI Countryman SE Essential Trim ALL4,E,BEV,230,42300,91.8,68.6,58.0,46.0
+ADAC35_0373,Mitsubishi Eclipse Cross EV Diamant Plus,E,BEV,160,47990,95.5,71.3,59.3,47.2
+ADAC35_0374,Mitsubishi Grandis 1.3 Turbo Diamant,S,Benzin (Hybridstatus prüfen),104,29390,75.1,57.7,49.1,40.8
+ADAC35_0375,Mitsubishi Outlander 2.4 Plug-In Hybrid Diamant 4WD,S/E,Plug-in-Hybrid (Super + Strom),225,49990,123.2,92.7,78.2,63.9
+ADAC35_0376,Nissan Ariya (87 kWh) Evolve Pack (OBC 22 kW),E,BEV,178,58840,121.2,88.6,73.6,57.7
+ADAC35_0377,Nissan X-Trail 1.5 VC-T e-POWER Acenta,S,Benzin (Hybridstatus prüfen),150,42890,99.0,74.1,61.9,49.8
+ADAC35_0378,Nissan Leaf (52 kWh) Engage,E,BEV,130,35950,86.2,64.1,53.5,42.0
+ADAC35_0379,Peugeot 308 1.5 Diesel 130 Style EAT8,D,Diesel (Hybridstatus prüfen),96,35590,93.3,69.0,57.6,45.5
+ADAC35_0380,Nissan Leaf (75 kWh) Engage,E,BEV,160,41200,93.1,69.3,57.8,45.3
+ADAC35_0381,Nissan Micra (40 kWh) Engage,E,BEV,90,26290,69.8,52.9,44.7,36.2
+ADAC35_0382,MINI Cooper One Essential Trim Steptronic (DKG),S,Benzin (Hybridstatus prüfen),90,26500,70.5,54.5,47.9,40.1
+ADAC35_0383,Nissan Micra (52 kWh) Advance,E,BEV,110,31290,75.9,57.6,48.7,39.4
+ADAC35_0384,Nissan Townstar EV Kombi L1 Acenta,E,BEV,90,36490,88.0,65.5,54.5,43.2
+ADAC35_0385,Nissan Townstar Kombi L1 DIG-T 130 Acenta,S,Benzin (Hybridstatus prüfen),96,30190,82.1,62.7,53.0,43.1
+ADAC35_0386,Opel Astra 1.6 Turbo Hybrid Edition eDCT,S/E,Plug-in-Hybrid (Super + Strom),144,38990,95.3,71.5,59.4,47.4
+ADAC35_0387,Opel Astra 1.2 DI Turbo Hybrid 48V Start eDCT,S,Benzin (Hybridstatus prüfen),107,31890,,60.8,,
+ADAC35_0388,Opel Astra 1.5 Diesel Start Automatik,D,Diesel (Hybridstatus prüfen),96,33490,,65.6,,
+ADAC35_0389,Opel Astra Electric Sports Tourer Start,E,BEV,115,37990,,60.3,,
+ADAC35_0390,Opel Astra Sports Tourer 1.2 DI Turbo Hybrid 48V Start eDCT,S,Benzin (Hybridstatus prüfen),107,33390,,62.6,,
+ADAC35_0391,Opel Astra Sports Tourer 1.5 Diesel Start Automatik,D,Diesel (Hybridstatus prüfen),96,34990,,66.5,,
+ADAC35_0392,Opel Astra Electric Start,E,BEV,115,36490,,59.3,,
+ADAC35_0393,Opel Astra Sports Tourer 1.6 Turbo Hybrid Edition eDCT,S/E,Plug-in-Hybrid (Super + Strom),144,36590,92.0,69.3,57.8,46.3
+ADAC35_0394,Opel Combo Electric Edition,E,BEV,100,39100,96.1,71.4,59.8,47.4
+ADAC35_0395,Opel Combo 1.2 DI Turbo Start/Stop Edition,S,Benzin (Hybridstatus prüfen),81,26590,82.7,62.6,53.7,43.4
+ADAC35_0396,Opel Combo 1.5 Diesel Edition,D,Diesel (Hybridstatus prüfen),75,27190,82.7,62.2,52.2,41.8
+ADAC35_0397,Opel Corsa Electric (50 kWh) Edition,E,BEV,100,30440,75.7,57.5,48.2,38.6
+ADAC35_0398,Opel Corsa Electric (54 kWh) Edition,E,BEV,115,31940,76.9,58.1,48.5,38.6
+ADAC35_0399,Opel Grandland 1.6 DI Turbo Plug-In-Hybrid Edition eDCT,S/E,Plug-in-Hybrid (Super + Strom),143,43950,106.1,79.5,66.6,53.1
+ADAC35_0400,Opel Grandland Electric (73 kWh) Edition,E,BEV,157,47350,105.7,77.9,64.4,50.3
+ADAC35_0401,Opel Grandland Electric Long Range (97 kWh) Edition,E,BEV,170,52150,111.8,82.3,68.0,53.1
+ADAC35_0402,Opel Mokka Electric Edition,E,BEV,115,37240,85.1,64.5,53.8,42.9
+ADAC35_0403,Opel Mokka 1.2 DI Turbo Edition,S,Benzin (Hybridstatus prüfen),100,27390,78.5,59.7,50.5,41.3
+ADAC35_0404,Opel Mokka Electric GSE,E,BEV,207,47800,101.5,77.7,65.3,52.7
+ADAC35_0405,Opel Vivaro Kombi (50 kWh),E,BEV,100,46250,124.9,92.1,75.9,59.0
+ADAC35_0406,Opel Vivaro Kombi (75 kWh),E,BEV,100,52250,131.7,97.1,80.2,62.3
+ADAC35_0407,VW Nutzfahrzeuge T7 Kombi kurz 2.0 TDI,D,Diesel (Hybridstatus prüfen),81,52312,126.3,93.1,77.9,61.8
+ADAC35_0408,Opel Zafira Electric (50 kWh) Edition,E,BEV,100,48250,128.3,94.3,77.7,60.3
+ADAC35_0409,Opel Zafira Electric (75 kWh) Edition,E,BEV,100,54250,135.3,98.9,81.0,62.7
+ADAC35_0410,VW Nutzfahrzeuge T7 Caravelle Shuttle kurz 2.0 TDI DIN AMF Bruns,D,Diesel (Hybridstatus prüfen),81,53895,122.9,91.1,76.6,61.2
+ADAC35_0411,Peugeot 3008 1.6 Plug-In Hybrid 225 Style e-DSC7,S,Benzin (Hybridstatus prüfen),165,43230,,64.3,,
+ADAC35_0412,Peugeot 3008 1.2 Hybrid 145 Style e-DSC6,S,Benzin (Hybridstatus prüfen),107,40340,,67.6,,
+ADAC35_0413,Peugeot 308 1.6 Plug-In Hybrid 195 Business e-DSC7,S/E,Plug-in-Hybrid (Super + Strom),143,41545,95.8,72.4,60.3,48.7
+ADAC35_0414,Peugeot 308 1.2 Hybrid 145 Style e-DSC6,S,Benzin (Hybridstatus prüfen),107,34310,85.8,64.6,53.6,43.1
+ADAC35_0415,Peugeot 308 SW 1.6 Plug-In Hybrid 195 Business e-DSC7,S/E,Plug-in-Hybrid (Super + Strom),143,42745,95.6,72.5,60.5,48.9
+ADAC35_0416,Peugeot 308 SW 1.2 Hybrid 145 Style e-DSC6,S,Benzin (Hybridstatus prüfen),107,35340,84.5,63.8,53.1,42.9
+ADAC35_0417,Peugeot 308 SW 1.5 Diesel 130 Style EAT8,D,Diesel (Hybridstatus prüfen),96,36620,94.8,70.0,58.5,46.2
+ADAC35_0418,Peugeot 408 1.6 Plug-In Hybrid 225 Allure Plus e-DSC7,S/E,Plug-in-Hybrid (Super + Strom),176,49050,,77.9,,
+ADAC35_0419,Peugeot 5008 1.6 Plug-In Hybrid 225 Style e-DSC7,S,Benzin (Hybridstatus prüfen),165,46380,,70.3,,
+ADAC35_0420,Peugeot 5008 1.2 Hybrid 145 Style e-DSC6,S,Benzin (Hybridstatus prüfen),107,43550,,75.4,,
+ADAC35_0421,Peugeot e-2008 156 Style,E,BEV,115,40700,89.5,66.5,55.1,43.6
+ADAC35_0422,Peugeot e-208 136 Style,E,BEV,100,36675,84.1,62.8,52.1,41.3
+ADAC35_0423,Peugeot 208 1.2 Turbo 100 Style,S,Benzin (Hybridstatus prüfen),74,24480,68.0,51.7,43.8,35.8
+ADAC35_0424,Peugeot e-208 156 Style,E,BEV,115,37675,83.9,62.6,51.9,41.0
+ADAC35_0425,Peugeot e-3008 210 Style,E,BEV,157,48090,,71.1,,
+ADAC35_0426,Peugeot e-3008 230 Long Range Allure Plus,E,BEV,170,54190,,76.0,,
+ADAC35_0427,Peugeot e-3008 325 Allure Plus AWD,E,BEV,239,52590,,74.9,,
+ADAC35_0428,Peugeot e-308 156 Style,E,BEV,115,42635,92.0,67.1,55.1,42.9
+ADAC35_0429,Peugeot e-308 SW 156 Style,E,BEV,115,43635,93.3,68.0,55.9,43.5
+ADAC35_0430,Peugeot e-408 Allure Plus,E,BEV,157,47750,,73.5,,
+ADAC35_0431,Peugeot e-5008 230 Long Range Allure Plus,E,BEV,170,56740,,83.9,,
+ADAC35_0432,Peugeot e-5008 325 Allure Plus AWD,E,BEV,239,55140,,82.7,,
+ADAC35_0433,Peugeot e-Expert Kombi L2 (49 kWh),E,BEV,100,45230,128.6,93.3,76.4,58.8
+ADAC35_0434,Peugeot e-Expert Kombi L2 (75 kWh),E,BEV,100,51230,136.6,99.0,81.0,62.2
+ADAC35_0435,Peugeot e-Rifter L1 Allure,E,BEV,100,38720,90.2,67.6,57.0,45.6
+ADAC35_0436,Peugeot Rifter L1 Benziner 110 Allure,S,Benzin (Hybridstatus prüfen),81,27170,76.1,58.8,50.3,41.5
+ADAC35_0437,Peugeot Rifter L1 Diesel 100 Allure,D,Diesel (Hybridstatus prüfen),75,27770,76.1,58.9,50.2,41.1
+ADAC35_0438,Peugeot e-Traveller L2 (49 kWh) Active,E,BEV,100,47230,129.0,94.0,77.3,59.9
+ADAC35_0439,Peugeot e-Traveller L2 (75 kWh) Active,E,BEV,100,53230,137.8,100.2,82.1,63.3
+ADAC35_0440,Polestar 2 Long Range Single Motor (82 kWh),E,BEV,220,57690,114.3,83.8,68.4,53.8
+ADAC35_0441,Mercedes-Benz C 300 Avantgarde 9G-TRONIC,S,Benzin (Hybridstatus prüfen),207,60279,132.8,97.9,80.6,64.3
+ADAC35_0442,Polestar 3 Rear Motor,E,BEV,245,78900,160.2,116.0,93.7,72.2
+ADAC35_0443,Polestar 4 Coupé Rear Motor,E,BEV,200,61900,136.1,98.9,80.2,62.2
+ADAC35_0444,Polestar 4 SUV Rear Motor,E,BEV,200,57900,131.4,95.7,77.6,60.3
+ADAC35_0445,Porsche Cayenne Coupé E-Hybrid Tiptronic S,SP/E,Plug-in-Hybrid (Super Plus + Strom),346,119800,203.1,151.6,128.7,104.8
+ADAC35_0446,Porsche Cayenne Coupé Tiptronic S,SP,Super Plus (Hybridstatus prüfen),260,106400,202.5,151.3,128.2,104.3
+ADAC35_0447,Porsche Cayenne Coupé Turbo E-Hybrid Tiptronic S,SP/E,Plug-in-Hybrid (Super Plus + Strom),544,193200,285.6,213.3,191.3,160.5
+ADAC35_0448,BMW X6 M Competition M Steptronic,SP,Super Plus (Hybridstatus prüfen),460,171900,300.8,222.3,185.1,148.4
+ADAC35_0449,Porsche Cayenne E-Hybrid Tiptronic S,SP/E,Plug-in-Hybrid (Super Plus + Strom),346,117100,201.4,151.7,129.6,106.6
+ADAC35_0450,Porsche Cayenne Tiptronic S,SP,Super Plus (Hybridstatus prüfen),260,102700,198.7,149.5,127.4,104.5
+ADAC35_0451,Porsche Cayenne Turbo E-Hybrid Tiptronic S,SP/E,Plug-in-Hybrid (Super Plus + Strom),544,189600,290.5,216.0,192.7,160.7
+ADAC35_0452,Porsche Macan,E,BEV,265,82200,,107.5,,
+ADAC35_0453,Porsche Macan Turbo,E,BEV,470,117800,,135.0,,
+ADAC35_0454,Porsche Cayenne GTS Tiptronic S,SP,Super Plus (Hybridstatus prüfen),368,145200,254.9,193.1,165.4,136.6
+ADAC35_0455,Porsche Panamera 4 E-Hybrid PDK,SP/E,Plug-in-Hybrid (Super Plus + Strom),346,132800,225.4,164.8,152.8,119.4
+ADAC35_0456,Porsche Panamera Turbo E-Hybrid PDK,SP/E,Plug-in-Hybrid (Super Plus + Strom),500,208900,,226.5,,
+ADAC35_0457,Porsche Panamera GTS PDK,SP,Super Plus (Hybridstatus prüfen),368,174700,296.7,216.8,195.3,153.9
+ADAC35_0458,Renault Kangoo E-Tech Electric Equilibre Comfort Range AC11 (OBC 11 kW),E,BEV,90,35950,90.7,68.1,56.8,44.9
+ADAC35_0459,Renault Kangoo TCe 130 FAP Equilibre,S,Benzin (Hybridstatus prüfen),96,30100,83.5,63.0,54.2,44.4
+ADAC35_0460,Renault Kangoo BLUE dCi 95 Equilibre,D,Diesel (Hybridstatus prüfen),70,30000,84.3,61.9,52.3,42.2
+ADAC35_0461,Renault Mégane E-Tech Electric 220 Comfort Range Techno,E,BEV,160,34990,,60.6,,
+ADAC35_0462,Renault Austral Mild Hybrid 150 Evolution Automatik,S,Benzin (Hybridstatus prüfen),109,34900,92.2,69.6,58.4,47.2
+ADAC35_0463,Renault R4 E-Tech Electric 120 Urban Range (40 kWh) Evolution,E,BEV,90,27690,73.9,55.8,47.0,37.5
+ADAC35_0464,Renault Captur TCe 115 Evolution,S,Benzin (Hybridstatus prüfen),84,24950,70.9,54.6,46.4,38.2
+ADAC35_0465,Renault R4 E-Tech Electric 150 Comfort Range (52 kWh) Evolution,E,BEV,110,30690,77.4,58.6,49.3,39.3
+ADAC35_0466,Renault R5 E-Tech Electric 120 Urban Range (40 kWh) Evolution,E,BEV,90,26290,67.6,51.6,43.8,35.2
+ADAC35_0467,Renault Clio TCe 115 Evolution,S,Benzin (Hybridstatus prüfen),84,19900,,51.0,,
+ADAC35_0468,Renault R5 E-Tech Electric 150 Comfort Range (52 kWh) Evolution,E,BEV,110,29290,71.1,54.3,46.0,37.0
+ADAC35_0469,Renault Rafale E-Tech Plug-in Hybrid 300 Esprit Alpine 4x4 Multi-Mode-Automatik,S/E,Plug-in-Hybrid (Super + Strom),221,53500,111.6,83.9,70.7,56.5
+ADAC35_0470,Renault Rafale Full Hybrid E-Tech 200 Techno Multi-Mode-Automatik,S,Benzin (Hybridstatus prüfen),147,44000,98.3,73.5,61.6,49.3
+ADAC35_0471,Renault Scénic E-Tech Electric 220 Comfort Range (67 kWh) Techno,E,BEV,160,37590,,63.5,,
+ADAC35_0472,Renault Twingo E-Tech Electric Evolution,E,BEV,60,19990,,41.3,,
+ADAC35_0473,SEAT Leon 1.5 e-HYBRID Style DSG,S/E,Plug-in-Hybrid (Super + Strom),150,39665,89.5,66.8,55.9,45.1
+ADAC35_0474,SEAT Leon 1.5 TSI Style,S,Benzin (Hybridstatus prüfen),85,29270,78.9,59.4,50.2,41.0
+ADAC35_0475,SEAT Leon Sportstourer 1.5 e-HYBRID Style DSG,S/E,Plug-in-Hybrid (Super + Strom),150,41265,89.6,67.2,56.4,45.6
+ADAC35_0476,SEAT Leon Sportstourer 1.5 TSI Style,S,Benzin (Hybridstatus prüfen),85,30955,78.3,59.2,50.2,41.2
+ADAC35_0477,SEAT Leon Sportstourer 2.0 TDI Style,D,Diesel (Hybridstatus prüfen),85,34915,87.0,63.8,53.4,42.5
+ADAC35_0478,Skoda Elroq 60 Essence,E,BEV,140,37890,88.2,65.3,55.1,43.4
+ADAC35_0479,Skoda Karoq 1.0 TSI Selection,S,Benzin (Hybridstatus prüfen),85,33930,81.5,62.0,52.8,43.5
+ADAC35_0480,Skoda Karoq 2.0 TDI Selection,D,Diesel (Hybridstatus prüfen),85,37270,89.2,66.0,55.6,44.4
+ADAC35_0481,Skoda Elroq 85 Selection,E,BEV,210,46890,97.5,73.2,62.3,49.7
+ADAC35_0482,Skoda Elroq RS,E,BEV,250,55240,111.0,83.8,71.5,57.4
+ADAC35_0483,MINI Countryman John Cooper Works ALL4 Sportgetriebe (DKG),SP,Super Plus (Hybridstatus prüfen),221,53200,117.4,89.3,77.2,63.3
+ADAC35_0484,Skoda Enyaq 60 Essence,E,BEV,140,42990,89.4,66.5,56.4,44.6
+ADAC35_0485,Skoda Kodiaq 1.5 TSI mHEV Selection DSG,S,Benzin (Hybridstatus prüfen),110,44190,102.7,76.2,64.0,51.7
+ADAC35_0486,Skoda Enyaq 85 Selection,E,BEV,210,50450,101.1,76.0,64.7,51.7
+ADAC35_0487,Skoda Enyaq Coupé 60 Selection,E,BEV,140,48450,99.0,72.7,60.8,47.5
+ADAC35_0488,Skoda Enyaq Coupé 85 Selection,E,BEV,210,53150,106.1,78.6,66.2,52.2
+ADAC35_0489,Skoda Enyaq Coupé RS,E,BEV,250,61600,110.3,82.0,69.7,55.8
+ADAC35_0490,Skoda Enyaq RS,E,BEV,250,58900,108.8,80.8,68.7,54.9
+ADAC35_0491,Skoda Epiq 55 Essence,E,BEV,155,32100,73.7,54.8,46.6,36.8
+ADAC35_0492,Skoda Kamiq 1.0 TSI Essence,S,Benzin (Hybridstatus prüfen),70,25980,65.8,50.6,43.4,36.0
+ADAC35_0493,Skoda Kodiaq 1.5 TSI iV PHEV Selection DSG,S/E,Plug-in-Hybrid (Super + Strom),150,49230,103.3,76.4,63.9,51.4
+ADAC35_0494,Skoda Peaq 60 Selection (5-Sitzer),E,BEV,150,49900,102.8,76.2,64.3,50.6
+ADAC35_0495,Skoda Peaq 90 Selection (5-Sitzer),E,BEV,210,57900,112.0,84.1,71.5,57.0
+ADAC35_0496,Skoda Superb Combi iV 1.5 TSI PHEV Selection DSG,S/E,Plug-in-Hybrid (Super + Strom),150,51650,107.0,78.7,65.5,52.4
+ADAC35_0497,Skoda Superb Combi 1.5 TSI mHEV Essence DSG,S,Benzin (Hybridstatus prüfen),110,42100,93.4,69.0,57.5,45.8
+ADAC35_0498,Skoda Superb Combi 2.0 TDI SCR Essence DSG,D,Diesel (Hybridstatus prüfen),110,46200,101.9,74.8,62.0,49.4
+ADAC35_0499,Skoda Superb iV 1.5 TSI PHEV Selection DSG,S/E,Plug-in-Hybrid (Super + Strom),150,51250,113.4,82.2,67.4,52.3
+ADAC35_0500,smart #1 Pro+,E,BEV,200,44490,87.6,68.5,58.4,48.8
+ADAC35_0501,smart #1 Pure,E,BEV,200,36990,79.6,62.2,53.1,44.3
+ADAC35_0502,smart #3 Pro,E,BEV,200,41140,80.1,61.3,52.1,43.0
+ADAC35_0503,Honda ZR-V 2.0 i-MMD e:HEV Elegance,S,Benzin (Hybridstatus prüfen),135,40900,94.8,70.8,59.1,47.7
+ADAC35_0504,smart #3 Pro+,E,BEV,200,46140,85.4,65.1,55.2,45.4
+ADAC35_0505,smart #5 Pro+,E,BEV,267,51400,97.9,74.9,63.7,52.3
+ADAC35_0506,Suzuki Across 2.5 Plug-in-Hybrid Comfort+ E-FOUR CVT,S/E,Plug-in-Hybrid (Super + Strom),227,55490,124.8,91.1,75.3,59.2
+ADAC35_0507,Suzuki e Vitara eAxle (49 kWh) Club,E,BEV,106,29990,76.0,57.0,47.5,37.9
+ADAC35_0508,Suzuki S-Cross 1.4 Boosterjet Hybrid Edition,S,Benzin (Hybridstatus prüfen),81,25390,71.4,54.4,45.8,37.6
+ADAC35_0509,Tesla Model 3,E,BEV,208,36990,86.9,64.1,52.6,41.6
+ADAC35_0510,Skoda Octavia 1.5 TSI ACT mHEV Essence DSG,S,Benzin (Hybridstatus prüfen),85,32140,77.4,58.2,49.3,40.3
+ADAC35_0511,Skoda Octavia 2.0 TDI SCR Selection DSG,D,Diesel (Hybridstatus prüfen),110,38880,96.5,70.6,58.9,46.8
+ADAC35_0512,Tesla Model 3 Premium,E,BEV,235,44990,97.7,72.1,59.2,46.9
+ADAC35_0513,Tesla Model Y,E,BEV,220,39990,93.0,67.8,55.1,43.1
+ADAC35_0514,Tesla Model Y Premium,E,BEV,220,50990,111.6,81.4,66.2,51.6
+ADAC35_0515,Tesla Model Y Premium AWD,E,BEV,324,53990,115.9,85.0,69.4,54.5
+ADAC35_0516,Toyota bZ4X Comfort,E,BEV,123,42990,92.3,68.3,56.7,44.4
+ADAC35_0517,Toyota RAV4 2.5 Hybrid Teamplayer,S,Benzin (Hybridstatus prüfen),136,43990,105.0,77.3,64.3,51.0
+ADAC35_0518,Toyota bZ4X Teamplayer,E,BEV,165,47990,98.7,72.7,60.3,47.1
+ADAC35_0519,Toyota bZ4X Touring Teamplayer,E,BEV,165,51990,103.8,76.4,63.2,49.2
+ADAC35_0520,Skoda Octavia Combi RS DSG,S,Benzin (Hybridstatus prüfen),195,50190,100.9,77.5,66.5,55.7
+ADAC35_0521,Toyota C-HR 2.0 Plug-In Hybrid Lounge,S/E,Plug-in-Hybrid (Super + Strom),164,44690,95.8,72.6,60.7,49.9
+ADAC35_0522,Toyota C-HR 1.8 Hybrid Active,S,Benzin (Hybridstatus prüfen),103,33990,80.9,60.9,51.4,41.6
+ADAC35_0523,"Toyota C-HR+ (57,7 kWh) Active",E,BEV,123,41990,91.0,68.0,56.5,44.7
+ADAC35_0524,Toyota Corolla Cross 1.8 Hybrid Active,S,Benzin (Hybridstatus prüfen),103,37690,84.6,63.5,53.3,43.3
+ADAC35_0525,Toyota C-HR+ (77 kWh) Teamplayer,E,BEV,165,45990,91.8,69.0,57.8,45.9
+ADAC35_0526,Toyota Mirai,W,Wasserstoff,134,68490,145.8,103.9,84.0,64.5
+ADAC35_0527,Toyota Prius 2.0 Plug-In Hybrid Active,S/E,Plug-in-Hybrid (Super + Strom),164,45990,96.6,72.0,60.1,48.3
+ADAC35_0528,Toyota Proace City Electric Verso L1 (50 kWh) Active,E,BEV,100,38830,94.2,70.1,58.4,46.0
+ADAC35_0529,Toyota Proace City Verso L1 1.2 Turbo Pure,S,Benzin (Hybridstatus prüfen),81,24265,74.8,57.2,48.9,39.8
+ADAC35_0530,Toyota Proace City Verso L1 1.5 D-4D Pure,D,Diesel (Hybridstatus prüfen),75,25885,76.7,57.8,48.6,39.1
+ADAC35_0531,Toyota Proace Electric Verso L1 (50 kWh) Pure,E,BEV,100,44230,114.2,83.1,69.2,54.1
+ADAC35_0532,Toyota Proace Electric Verso L1 (75 kWh) Pure,E,BEV,100,50230,122.3,88.7,73.6,57.3
+ADAC35_0533,Toyota RAV4 2.5 Plug-in Hybrid Teamplayer,S/E,Plug-in-Hybrid (Super + Strom),200,49990,108.3,79.7,66.4,52.6
+ADAC35_0534,Toyota Urban Cruiser (61 kWh) Teamplayer,E,BEV,128,38990,87.8,65.8,54.8,43.6
+ADAC35_0535,Volvo EC40 Single Motor Core,E,BEV,175,51890,106.6,80.4,66.5,53.5
+ADAC35_0536,Volvo EC40 Single Motor Extended Range Core,E,BEV,185,54690,109.9,82.7,68.3,54.8
+ADAC35_0537,Volvo EX30 Cross Country P5 Long Range electric Plus,E,BEV,200,48990,99.3,75.0,62.0,49.9
+ADAC35_0538,Volvo EX30 P3 electric Essential,E,BEV,110,34990,80.1,61.5,51.4,42.0
+ADAC35_0539,Volvo EX30 P5 Long Range electric Core,E,BEV,200,43490,92.6,71.1,59.4,48.4
+ADAC35_0540,Volvo EX40 P5 electric Essential,E,BEV,175,47490,99.8,75.6,62.8,50.8
+ADAC35_0541,Volvo EX40 P5 Long Range electric Core,E,BEV,185,53090,106.7,80.6,66.6,53.6
+ADAC35_0542,Volvo EX60 P10 Electric Plus AWD,E,BEV,375,65990,125.2,92.8,76.8,61.2
+ADAC35_0543,Volvo EX60 P10 Electric Plus First Edition AWD,E,BEV,375,68990,128.7,95.2,78.8,62.6
+ADAC35_0544,Volvo EX60 P6 Electric Plus,E,BEV,275,62990,120.0,88.1,72.4,57.0
+ADAC35_0545,Volvo EX90 Single Motor Core (7-Sitzer),E,BEV,245,84190,156.7,114.4,93.6,73.1
+ADAC35_0546,Volvo EX90 Twin Motor Core AWD (7-Sitzer),E,BEV,335,89990,162.8,119.9,98.9,78.2
+ADAC35_0547,Volvo V60 T6 Essential AWD Geartronic,S/E,Plug-in-Hybrid (Super + Strom),247,59990,124.9,91.8,75.7,59.7
+ADAC35_0548,Volvo V60 B4 Essential DKG,S,Benzin (Hybridstatus prüfen),145,48590,111.6,82.8,68.6,54.0
+ADAC35_0549,Volvo XC60 T6 Long Range Plug-in-Hybrid Core AWD Geartronic,S/E,Plug-in-Hybrid (Super + Strom),262,69990,,84.4,,
+ADAC35_0550,Volvo XC90 Plug-in Hybrid T8 Long Range Core AWD Geartronic,S/E,Plug-in-Hybrid (Super + Strom),339,90990,,116.2,,
+ADAC35_0551,VW Golf 1.5 eHybrid Life DSG,S/E,Plug-in-Hybrid (Super + Strom),150,44840,92.0,68.5,57.5,46.2
+ADAC35_0552,VW Golf 1.5 TSI Trend,S,Benzin (Hybridstatus prüfen),85,30210,74.3,56.4,48.0,39.6
+ADAC35_0553,VW Golf GTE DSG,S/E,Plug-in-Hybrid (Super + Strom),200,49375,100.0,75.2,63.1,51.5
+ADAC35_0554,VW ID. Polo (37 kWh) Trend,E,BEV,85,24995,62.1,46.9,39.6,32.0
+ADAC35_0555,VW Polo 1.0 Trend,S,Benzin (Hybridstatus prüfen),59,20380,58.4,44.9,39.1,32.7
+ADAC35_0556,VW ID. Polo (52 kWh) Life,E,BEV,155,33795,70.6,53.2,44.7,36.0
+ADAC35_0557,VW ID. Polo GTI,E,BEV,166,39995,78.5,59.6,50.3,40.9
+ADAC35_0558,VW ID.3 Neo (50 kWh) Trend,E,BEV,125,33995,83.3,62.1,51.9,41.2
+ADAC35_0559,VW ID.3 Neo (58 kWh) Life,E,BEV,140,39195,88.2,65.9,55.2,43.8
+ADAC35_0560,VW ID.3 Neo (79 kWh) Life,E,BEV,170,44995,93.9,69.0,57.2,44.9
+ADAC35_0561,VW ID.7 Tourer GTX 4MOTION,E,BEV,250,64635,121.3,89.6,75.1,59.5
+ADAC35_0562,VW Passat Variant 1.5 eTSI ACT Trend DSG,S,Benzin (Hybridstatus prüfen),110,42930,96.8,71.4,60.0,49.0
+ADAC35_0563,VW ID.7 Tourer Pro,E,BEV,210,55305,107.7,79.4,66.4,52.5
+ADAC35_0564,VW Passat Variant 2.0 TDI Trend DSG,D,Diesel (Hybridstatus prüfen),90,44555,103.9,75.5,62.8,51.0
+ADAC35_0565,VW ID.7 Tourer Pro S,E,BEV,210,60295,113.1,83.0,69.2,54.4
+ADAC35_0566,VW Passat Variant 1.5 eHybrid Trend DSG,S/E,Plug-in-Hybrid (Super + Strom),150,53490,110.0,80.8,66.8,52.9
+ADAC35_0567,VW Tayron 1.5 eHybrid OPF Life DSG,S/E,Plug-in-Hybrid (Super + Strom),150,55520,106.6,78.7,66.1,53.1
+ADAC35_0568,VW Tiguan 1.5 eHybrid OPF Life DSG,S/E,Plug-in-Hybrid (Super + Strom),150,52735,96.5,71.8,60.6,49.3
+ADAC35_0569,VW Tiguan 1.5 eTSI Trend DSG,S,Benzin (Hybridstatus prüfen),96,39385,82.9,62.5,53.2,44.0
+ADAC35_0570,VW Nutzfahrzeuge Caddy 1.5 TSI eHybrid OPF Trend DSG,S/E,Plug-in-Hybrid (Super + Strom),110,44304,95.3,71.3,60.3,49.0
+ADAC35_0571,VW Nutzfahrzeuge Caddy 1.5 TSI OPF Trend,S,Benzin (Hybridstatus prüfen),85,34201,84.8,64.3,55.0,45.3
+ADAC35_0572,VW Nutzfahrzeuge Caddy 2.0 TDI SCR Trend,D,Diesel (Hybridstatus prüfen),75,36105,89.5,66.2,55.7,44.8
+ADAC35_0573,VW Nutzfahrzeuge ID. Buzz kurz GTX 4MOTION,E,BEV,250,68223,128.9,95.5,80.8,65.2
+ADAC35_0574,VW Nutzfahrzeuge ID. Buzz kurz Pro,E,BEV,210,56061,120.1,87.9,73.6,58.3
+ADAC35_0575,VW Nutzfahrzeuge ID. Buzz kurz Pure,E,BEV,140,52271,111.9,81.2,67.7,53.2
+ADAC35_0576,VW Nutzfahrzeuge ID. Buzz lang GTX 4MOTION,E,BEV,250,70049,130.5,96.5,81.5,65.7
+ADAC35_0577,VW Nutzfahrzeuge ID. Buzz lang Pro,E,BEV,210,57888,122.4,89.5,74.9,59.4
+ADAC35_0578,VW Nutzfahrzeuge T7 California 1.5 eHybrid OPF Beach 4MOTION DSG,S/E,Plug-in-Hybrid (Super + Strom),180,78243,146.1,105.6,86.3,67.8
+ADAC35_0579,VW Nutzfahrzeuge T7 California 2.0 TSI OPF Beach DSG,S,Benzin (Hybridstatus prüfen),150,66402,135.6,100.3,83.7,67.8
+ADAC35_0580,VW Nutzfahrzeuge T7 California 2.0 TDI SCR Beach DSG,D,Diesel (Hybridstatus prüfen),110,66087,127.4,93.0,77.0,61.4
+ADAC35_0581,VW Nutzfahrzeuge T7 e-Caravelle kurz,E,BEV,100,66081,141.0,100.4,81.7,61.8
+ADAC35_0582,VW Nutzfahrzeuge T7 e-Kombi kurz,E,BEV,100,62761,136.5,97.2,79.1,59.9
+ADAC35_0583,VW Nutzfahrzeuge T7 Multivan 1.5 eHybrid OPF Trend 4MOTION DSG,S/E,Plug-in-Hybrid (Super + Strom),180,67836,127.1,93.0,76.9,61.6
